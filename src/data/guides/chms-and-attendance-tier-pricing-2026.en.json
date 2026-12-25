@@ -1,0 +1,445 @@
+{
+  "slug": "chms-and-attendance-tier-pricing-2026",
+  "title": "2026 ChMS and Attendance-Tier Pricing Guide",
+  "subtitle": "A procurement breakdown of published 2026 USD rate cards across 11 church management platforms, member-band ladders, flat-fee suites, modular add-ons, and clean-license open-source alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not IRS or tax-deductible receipt legal advice, child-safety background-check compliance certification, CCLI or music copyright licensing advice, or PCI-DSS payment compliance sign-off.",
+  "sections": [
+    {
+      "heading": "1. How Church Management Pricing Works in 2026",
+      "paragraphs": [
+        "Most churches overpay for church management software (ChMS) for one simple reason: they compare a vendor's entry headline price against another vendor's all-inclusive suite without normalizing for congregation size, billing cadence, one-time setup fees, and paid add-ons. Across the 163 surviving 1:1 software platforms cataloged on ChoirBellbird as of December 25, 2026, only 36 carry public USD rate cards (23 commercial and 13 freemium), while 115 rely on custom quotes and 48 carry modeled estimates. Within the ChMS category alone, 36 platforms compete directly alongside 34 check-in and communications tools.",
+        "This guide examines the 11 most commonly shortlisted ChMS and member-communications platforms using strictly verified 2026 public pricing pages: Planning Center, ChurchTrac, ChMeetings, Breeze ChMS, Elvanto, One Church Software, Faith Teams, ChurchSpring (listed in ChoirBellbird under church-app-live), Tithely, Flocknote, and Subsplash. Every dollar amount, percentage discount, and member threshold below comes verbatim from those published rate cards, with annualized totals derived mathematically and labeled as calculated.",
+        "Three pricing structures dominate the market in 2026. First, attendance- and name-band plans charge progressively more as your database grows—common at ChurchTrac, ChMeetings, Elvanto, and Flocknote. Second, flat-fee and unlimited-member suites trade a higher starting ticket for predictable budgets during growth spurts—seen at Breeze ChMS, ChurchSpring, One Church Software, Faith Teams, and Tithely All-Access. Third, modular and quote-led systems such as Planning Center and Subsplash open with a $0/mo People or Giving entry point and layer subscription modules, transaction fees, or custom mobile app contracts on top."
+      ],
+      "bullets": [
+        "Catalog snapshot (ChoirBellbird, 2026-12-25): 163 surviving platforms total — 36 ChMS, 34 check-in/comms, 37 giving/finance, 44 worship/media, and 12 clean-SPDX open-source ministry repos (107,779 combined GitHub stars).",
+        "Rate-card visibility: 36 platforms publish verifiable USD prices (23 commercial, 13 freemium); 115 are quote-led or custom; 48 are modeled benchmarks.",
+        "Budget trap to watch first: Compare Year 1 cash outlay (subscription plus setup fees and essential add-ons) separately from Year 2 renewal outlay, especially when a vendor omits decimals on annual display labels or requires annual prepay."
+      ]
+    },
+    {
+      "heading": "2. Master 2026 ChMS Rate-Card Overview",
+      "paragraphs": [
+        "Before projecting growth tiers, procurement committees need one clean side-by-side baseline showing what each vendor actually sells at the entry price. A $0/mo freemium entry point does not always mean free full operations: Planning Center's $0 People database excludes paid worship planning, check-in, and facilities modules, while Subsplash Giving ($0/mo) excludes quote-led mobile apps and media hosting.",
+        "Note the billing unit column carefully. ChurchTrac, ChMeetings, Elvanto, and Flocknote tie price directly to people, names, or active adults, so archiving inactive visitors before a renewal check directly lowers invoices. By contrast, Breeze ChMS, ChurchSpring, One Church Software, Faith Teams, and Tithely price by flat plan or campus tier, removing the incentive to purge historical records solely to stay below a threshold."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model / Unit",
+          "Entry Price (Monthly / Annual)",
+          "Published Higher or Suite Tiers",
+          "Notable Setup, Add-Ons, or Limits"
+        ],
+        "rows": [
+          [
+            "Planning Center",
+            "Freemium / Flat & modular",
+            "$0/mo People database",
+            "Optional Services, Check-Ins, Giving, and Facilities scale modularly",
+            "Music Stand add-on $5/mo; Giving processing fees apply"
+          ],
+          [
+            "ChurchTrac",
+            "Commercial / Attendance tier",
+            "$29/mo ($26.10/mo annual eq.)",
+            "75 names $29, 125 $39, 250 $59, 500 $79, 1,000 $99, unlimited $119/mo",
+            "Annual billing saves 10%; Enhanced messaging +$7/mo"
+          ],
+          [
+            "ChMeetings",
+            "Freemium / Attendance tier",
+            "$0/mo (up to 50 people)",
+            "100 $12, 250 $25, 500 $40, 1,000 $50, unlimited $60/mo",
+            "All 16 core ChMS features included across tiers"
+          ],
+          [
+            "Breeze ChMS",
+            "Commercial / Per campus",
+            "$72/mo ($72/mo annual rate)",
+            "Optional suites priced higher",
+            "Unlimited users and member profiles; free online giving integration"
+          ],
+          [
+            "Elvanto",
+            "Commercial / Attendance tier",
+            "$19/mo ($15.20/mo annual)",
+            "50 active adults $19/$15.20, 100 $39/$31.20, 200+ starts $78/$62.40/mo",
+            "$149 one-time setup fee; vendor site omits decimal dots on annual labels"
+          ],
+          [
+            "One Church Software",
+            "Commercial / Flat tier",
+            "$58/mo Core ($46.40/mo annual eq.)",
+            "Financial-only $36/mo ($345.60/yr); Core $556.80/yr; Core+ multi-campus $82/mo ($787.20/yr)",
+            "Core annual saves $139.20/yr vs monthly billing"
+          ],
+          [
+            "Faith Teams",
+            "Commercial / Flat tier",
+            "$75/mo ($62.50/mo annual eq.)",
+            "$750/yr starting tier; higher tiers $950, $1,250, and $1,500/yr",
+            "Starting plan includes people, mobile app, and livestream links"
+          ],
+          [
+            "ChurchSpring (church-app-live)",
+            "Commercial / Flat tier",
+            "$49/mo ($40.83/mo exact; $41 displayed)",
+            "Sprout $490/yr ($41/mo); Core $990/yr ($83/mo); Enterprise $1,490/yr ($124/mo)",
+            "Sprout annual saves $98/yr vs $49/mo; unlimited members"
+          ],
+          [
+            "Tithely",
+            "Freemium / Flat tier",
+            "$0/mo Online Giving only",
+            "Full All-Access suite listed at $119/mo",
+            "Giving fees: 2.9% + $0.30 card, 1% + $0.30 ACH, 3.5% + $0.30 AMEX"
+          ],
+          [
+            "Flocknote",
+            "Freemium / Attendance tier",
+            "$0/mo (up to 40 members)",
+            "Larger church Starter sample observed at $75/mo",
+            "Free forever up to 40 members; Complete add-on +$10/mo to +$17/mo"
+          ],
+          [
+            "Subsplash",
+            "Freemium / Flat tier & quote",
+            "$0/mo Subsplash Giving",
+            "Custom mobile app and media suites are quote-led",
+            "Payment processing fees apply on Giving; no public flat suite price"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Attendance- and Name-Band Pricing Ladder Compared",
+      "paragraphs": [
+        "When a church grows from 60 people to 300 people, band-based software feels very different depending on where tier ceilings sit and how aggressively each vendor steps up pricing. Comparing the exact published ceilings of ChurchTrac, ChMeetings, Elvanto, and Flocknote clarifies why counting rules matter before you sign. ChurchTrac counts names across all-in-one modules (ChMS, fund accounting, giving, check-in, and worship), ChMeetings counts people with all 16 core features included, Elvanto counts active adults, and Flocknote counts members.",
+        "ChurchTrac's full ladder gives budget committees unusually clean forecasting: 75 names ($29/mo), 125 ($39/mo), 250 ($59/mo), 500 ($79/mo), 1,000 ($99/mo), and unlimited ($119/mo). Paying annually applies a 10% savings across the board, which calculates cleanly to $26.10, $35.10, $53.10, $71.10, $89.10, and $107.10 per month equivalent ($313.20 to $1,285.20 per year). Teams that want upgraded texting or messaging tools should budget an extra $7/mo ($84/yr) for ChurchTrac's enhanced messaging add-on.",
+        "ChMeetings undercuts every commercial rival on pure subscription fee from 50 people up through unlimited records: 50 people cost $0/mo, 100 cost $12/mo ($144/yr), 250 cost $25/mo ($300/yr), 500 cost $40/mo ($480/yr), 1,000 cost $50/mo ($600/yr), and unlimited people cost $60/mo ($720/yr). Because all 16 core ChMS features ship inside those tiers, small and mid-sized parishes with disciplined IT hygiene can save hundreds of dollars annually compared with legacy flat-fee bundles—provided they confirm their required giving processor integration and local support expectations during a pilot.",
+        "Elvanto requires careful invoice verification for two reasons documented on its public pricing page. First, while monthly rates read $19/mo (50 active adults), $39/mo (100 active adults), and starting at $78/mo (200+ active adults), annual rates represent a 20% discount ($15.20, $31.20, and $62.40 per month equivalent), yet the vendor's website omits decimal dots on the annual display labels. Never copy those unformatted numbers into a board spreadsheet without checking the decimal placement at checkout. Second, Elvanto charges a $149 one-time setup fee, pushing Year 1 cost for a 50-adult church to $331.40 on annual billing ($182.40 + $149) or $377.00 on monthly billing ($228 + $149), and for a 200+ adult church to at least $897.80 annually ($748.80 + $149) or $1,085.00 monthly ($936 + $149)."
+      ],
+      "table": {
+        "headers": [
+          "Congregation Size Band",
+          "ChurchTrac (Monthly / 10%-Off Annual Eq.)",
+          "ChMeetings (Monthly / Annualized)",
+          "Elvanto (Monthly / Annual Eq., +$149 Setup)",
+          "Flocknote (Observed Public Pricing)"
+        ],
+        "rows": [
+          [
+            "Up to 40",
+            "$29/mo / $26.10/mo (75-name tier)",
+            "$0/mo ($0/yr; 50-person tier)",
+            "$19/mo / $15.20/mo (50 active adults)",
+            "$0/mo free forever (up to 40 members)"
+          ],
+          [
+            "50",
+            "$29/mo / $26.10/mo (75-name tier)",
+            "$0/mo ($0/yr)",
+            "$19/mo / $15.20/mo (50 active adults)",
+            "Moves above free 40-member tier (quote / Starter)"
+          ],
+          [
+            "75",
+            "$29/mo / $26.10/mo (exact ceiling)",
+            "$12/mo ($144/yr; 100-person tier)",
+            "$39/mo / $31.20/mo (100 active adults)",
+            "Larger church Starter sample observed at $75/mo"
+          ],
+          [
+            "100",
+            "$39/mo / $35.10/mo (125-name tier)",
+            "$12/mo ($144/yr; exact ceiling)",
+            "$39/mo / $31.20/mo (exact ceiling)",
+            "Larger church Starter sample observed at $75/mo"
+          ],
+          [
+            "125",
+            "$39/mo / $35.10/mo (exact ceiling)",
+            "$25/mo ($300/yr; 250-person tier)",
+            "$78/mo / $62.40/mo (200+ starts here)",
+            "Complete add-on +$10/mo to +$17/mo above Starter"
+          ],
+          [
+            "200+",
+            "$59/mo / $53.10/mo (250-name tier)",
+            "$25/mo ($300/yr; 250-person tier)",
+            "$78/mo / $62.40/mo (starting rate for 200+)",
+            "Verify exact band quote + Complete add-on"
+          ],
+          [
+            "250",
+            "$59/mo / $53.10/mo (exact ceiling)",
+            "$25/mo ($300/yr; exact ceiling)",
+            "$78+/mo / $62.40+/mo (confirm 250+ quote)",
+            "Verify exact band quote + Complete add-on"
+          ],
+          [
+            "500",
+            "$79/mo / $71.10/mo (exact ceiling)",
+            "$40/mo ($480/yr; exact ceiling)",
+            "200+ custom/higher band — verify quote",
+            "Verify exact band quote + Complete add-on"
+          ],
+          [
+            "1,000",
+            "$99/mo / $89.10/mo (exact ceiling)",
+            "$50/mo ($600/yr; exact ceiling)",
+            "200+ custom/higher band — verify quote",
+            "Verify exact band quote + Complete add-on"
+          ],
+          [
+            "Unlimited",
+            "$119/mo / $107.10/mo (exact ceiling)",
+            "$60/mo ($720/yr; exact ceiling)",
+            "No published flat unlimited tier",
+            "No published flat unlimited tier"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Flat-Fee and All-Access Suites: Predictable Annual Budgets",
+      "paragraphs": [
+        "Growing churches with seasonal holiday spikes, large archived visitor rosters, or transient college ministries often find flat-fee pricing calmer to govern than attendance caps. Rather than auditing who counts as an active adult every quarter, committees approve a single annual dollar line and stop policing record counts.",
+        "Breeze ChMS sets the simplest benchmark in the category: $72/mo ($864/yr annualized) with unlimited users and member profiles, plus free online giving integration (with optional expanded suites priced higher). Because Breeze does not discount annually on its published rate card ($72/mo monthly and $72/mo annual), monthly cash-flow churches lose nothing by staying on month-to-month billing during the first year while proving volunteer adoption.",
+        "One Church Software and ChurchSpring (church-app-live) reward annual prepayment directly. One Church Software prices Core at $58/mo monthly ($696/yr) or $556.80/yr billed annually ($46.40/mo equivalent), saving exactly $139.20/yr (20%). Multi-campus congregations step up to Core+ at $82/mo ($984/yr) or $787.20/yr annually ($65.60/mo equivalent, saving $196.80/yr), while finance-only buyers can unbundle the ledger at $36/mo ($432/yr) or $345.60/yr annually ($28.80/mo equivalent, saving $86.40/yr). ChurchSpring lists unlimited members across three annual-first plans: Sprout at $490/yr ($40.83/mo exact; $41/mo displayed, saving $98/yr compared with $49/mo monthly = $588/yr), Core at $990/yr ($83/mo displayed; $82.50/mo exact), and Enterprise at $1,490/yr ($124/mo displayed; $124.17/mo exact).",
+        "Faith Teams and Tithely All-Access round out the bundled suite segment. Faith Teams starts at $75/mo or $750/yr ($62.50/mo annual equivalent), combining people management, a mobile app, and livestream links, with published higher tiers at $950, $1,250, and $1,500 per year ($79.17, $104.17, and $125.00/mo equivalents). Tithely advertises its full All-Access suite at $119/mo ($1,428/yr annualized)—the exact same headline monthly figure as ChurchTrac's unlimited monthly tier ($119/mo), though ChurchTrac drops to $107.10/mo equivalent ($1,285.20/yr) on annual billing and includes fund accounting directly."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Monthly Billing",
+          "Annual Prepay Total",
+          "Annual Monthly Eq. (Calculated)",
+          "Included Scope / Member Limit"
+        ],
+        "rows": [
+          [
+            "ChurchSpring — Sprout (church-app-live)",
+            "$49/mo ($588/yr)",
+            "$490/yr",
+            "$40.83/mo ($41 displayed)",
+            "Unlimited members; saves $98/yr vs monthly"
+          ],
+          [
+            "ChurchSpring — Core (church-app-live)",
+            "Annual headline published",
+            "$990/yr",
+            "$82.50/mo ($83 displayed)",
+            "Unlimited members; mid-tier bundle"
+          ],
+          [
+            "ChurchSpring — Enterprise (church-app-live)",
+            "Annual headline published",
+            "$1,490/yr",
+            "$124.17/mo ($124 displayed)",
+            "Unlimited members; top published tier"
+          ],
+          [
+            "One Church — Financial-only",
+            "$36/mo ($432/yr)",
+            "$345.60/yr",
+            "$28.80/mo",
+            "Accounting-only module; saves $86.40/yr"
+          ],
+          [
+            "One Church — Core",
+            "$58/mo ($696/yr)",
+            "$556.80/yr",
+            "$46.40/mo",
+            "Core ChMS suite; saves $139.20/yr"
+          ],
+          [
+            "One Church — Core+ multi-campus",
+            "$82/mo ($984/yr)",
+            "$787.20/yr",
+            "$65.60/mo",
+            "Multi-campus ChMS suite; saves $196.80/yr"
+          ],
+          [
+            "Breeze ChMS — Standard",
+            "$72/mo ($864/yr)",
+            "$864/yr (no published discount)",
+            "$72.00/mo",
+            "Unlimited users & member profiles + giving integration"
+          ],
+          [
+            "Faith Teams — Starting Tier",
+            "$75/mo ($900/yr)",
+            "$750/yr",
+            "$62.50/mo",
+            "People, mobile app, livestream links; saves $150/yr"
+          ],
+          [
+            "Faith Teams — Higher Tiers",
+            "Annual tiers published",
+            "$950 / $1,250 / $1,500/yr",
+            "$79.17 / $104.17 / $125.00/mo",
+            "Expanded feature and capacity levels"
+          ],
+          [
+            "Tithely — All-Access Suite",
+            "$119/mo ($1,428/yr)",
+            "Verify annual quote at checkout",
+            "$119.00/mo (monthly baseline)",
+            "Full suite vs standalone $0/mo Online Giving"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Modular and Quote-Led Platforms: Planning Center and Subsplash",
+      "paragraphs": [
+        "Planning Center occupies a unique position in church procurement because its core People database is genuinely $0/mo. Small teams frequently begin there to track households, birthdays, and visitor follow-up notes at zero SaaS expense. Cost expansion arrives only when a ministry turns on optional modules—Services, Check-Ins, Giving, and Facilities—which scale modularly, alongside smaller add-ons such as the Music Stand add-on at $5/mo and transaction processing fees on Giving. Because this verified dataset lists only the $0/mo People database and the $5/mo Music Stand add-on publicly without inventing module-tier quotes, buyers should build a written worksheet of expected weekly check-in attendance, volunteer counts, and active giving volume before requesting exact Planning Center module totals.",
+        "Subsplash follows a quote-led distribution pattern anchored by a $0/mo Giving entry point. Subsplash Giving carries no monthly platform fee in the published card (standard payment processing fees apply), while custom-branded mobile applications and media suites require direct sales quoting. For finance committees, that creates a clean governance split: evaluate Subsplash Giving purely on processing rates and donor experience first, and require a separate written multi-year total for custom mobile app design, store-maintenance terms, media storage overages, and exit data-export clauses before combining contracts.",
+        "The practical procurement takeaway across both modular and quote-led vendors is to cap Year 1 scope. Signing a multi-module bundle for rooms, small groups, custom apps, and video libraries before volunteers even adopt attendance check-in inflates paid shelfware without helping Sunday mornings."
+      ],
+      "bullets": [
+        "Planning Center pilot tactic: Start on $0/mo People, import one clean directory export, test volunteer usability, and price each additional module (Services, Check-Ins, Giving, Facilities, plus Music Stand $5/mo) individually before enabling billing.",
+        "Subsplash quote checklist: Separate the $0/mo Giving processing schedule from custom mobile app build fees, renewal escalation caps, and media bandwidth limits.",
+        "Flocknote boundary check: If you only need email and text bulletins for up to 40 members, Flocknote stays $0/mo forever. Past 40 members, request an exact tier quote—our verified sample shows a larger-church Starter rate at $75/mo, with the Complete add-on adding +$10/mo to +$17/mo."
+      ]
+    },
+    {
+      "heading": "6. Open-Source Self-Hosted ChMS Alternatives",
+      "paragraphs": [
+        "ChoirBellbird audits open-source ministry repositories strictly for clean SPDX licenses and active maintenance status. Six surviving clean-SPDX ChMS repositories appear in the December 25, 2026 catalog snapshot, spanning MIT and AGPL-3.0 licenses. None charges a per-member vendor subscription fee, which eliminates attendance-band inflation altogether—but zero license fee is never zero total cost.",
+        "Churches choosing self-hosted software assume responsibility for server hosting, SSL renewals, automated backups, security patching, email deliverability configuration, and PCI-compliant payment processor wiring. MIT-licensed projects (ChurchCRM, B1Admin, B1App, EcclesiaCRM, and Local Church Management) impose minimal copyleft obligations when customized internally, whereas AGPL-3.0 (CiviCRM) requires churches or vendors who modify and expose the software over a network to make corresponding source changes available under the same license. If a volunteer IT administrator plans to leave in 12 months, paying $12–$60/mo for ChMeetings or $26.10–$107.10/mo equivalent for ChurchTrac is usually safer and cheaper than rescuing an unpatched server."
+      ],
+      "table": {
+        "headers": [
+          "Project (GitHub Repo)",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed",
+          "Operational Consideration"
+        ],
+        "rows": [
+          [
+            "ChurchCRM (ChurchCRM/CRM)",
+            "MIT",
+            "1,030",
+            "2026-12-25",
+            "Active PHP/MySQL church CRM; self-hosted backups & updates required"
+          ],
+          [
+            "CiviCRM (civicrm/civicrm-core)",
+            "AGPL-3.0",
+            "801",
+            "2026-12-25",
+            "Broad nonprofit constituent platform; network copyleft license applies"
+          ],
+          [
+            "B1Admin (ChurchApps/B1Admin)",
+            "MIT",
+            "177",
+            "2026-12-25",
+            "Admin interface within the ChurchApps open-source stack"
+          ],
+          [
+            "EcclesiaCRM (phili67/ecclesiacrm)",
+            "MIT",
+            "65",
+            "2026-12-24",
+            "Fork-lineage church CRM; verify community support depth locally"
+          ],
+          [
+            "Local Church Management (eruditewbt/local_church_management)",
+            "MIT",
+            "62",
+            "2025-12-24",
+            "Smallest update cadence among listed repos; test before committing"
+          ],
+          [
+            "B1App (ChurchApps/B1App)",
+            "MIT",
+            "32",
+            "2026-12-25",
+            "Companion member app paired with ChurchApps backend projects"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Three Practical Congregation Budget Scenarios",
+      "paragraphs": [
+        "Real finance committees do not buy an abstract market average; they pick the best fit for their Sunday attendance, volunteer skill level, and giving mix. Three worked annual budgets below illustrate how published rate cards compare using pure software subscription totals (excluding variable online-giving card/ACH processing fees, tax preparation, and optional SMS bundles beyond those explicitly listed)."
+      ],
+      "bullets": [
+        "40-to-50-member church plant (ultra-lean budget): ChMeetings stays $0/mo ($0/yr) up to 50 people with all 16 core features. Flocknote covers communications free forever up to 40 members ($0/mo). Planning Center People is $0/mo if you only need household tracking. By contrast, ChurchTrac's 75-name tier runs $26.10/mo annual equivalent ($313.20/yr) or $29/mo monthly ($348/yr)—justified if you want built-in fund accounting right away—and Elvanto's 50-adult tier costs $331.40 in Year 1 with annual prepay plus the $149 setup fee ($182.40/yr from Year 2 onward).",
+        "250-member growing church (all-in-one admin value): ChMeetings costs $25/mo ($300/yr) with 16 core features. ChurchSpring Sprout (church-app-live) runs $490/yr ($40.83/mo exact) with unlimited members. One Church Software Core costs $556.80/yr billed annually ($46.40/mo eq.; $696/yr monthly). ChurchTrac's 250-name tier runs $53.10/mo annual equivalent ($637.20/yr) or $708/yr monthly—adding $7/mo ($84/yr) if you enable enhanced messaging. Faith Teams starts at $750/yr ($62.50/mo eq.), Breeze sits flat at $864/yr ($72/mo), and Tithely All-Access runs $1,428/yr annualized ($119/mo).",
+        "1,000+ or multi-campus church (scaling past band cliffs): ChMeetings peaks at $60/mo ($720/yr) for unlimited people ($50/mo = $600/yr at 1,000). One Church Software Core+ multi-campus costs $787.20/yr annually ($65.60/mo eq.; $984/yr monthly). Breeze stays flat at $864/yr ($72/mo) with unlimited profiles. ChurchTrac charges $89.10/mo annual equivalent at 1,000 names ($1,069.20/yr) or $107.10/mo unlimited ($1,285.20/yr). Faith Teams' upper tiers cap its published list at $1,500/yr ($125/mo eq.), and ChurchSpring Enterprise publishes at $1,490/yr ($124.17/mo exact). For custom mobile apps or multi-site media needs, Subsplash and quote-led vendors require written RFPs."
+      ]
+    },
+    {
+      "heading": "8. Pre-Contract Checklist and Migration Discipline",
+      "paragraphs": [
+        "Most migration regrets come from skipping mundane operational checks during a polished sales demo. Before your board approves an annual subscription or gives notice to an existing ChMS provider, complete one structured verification sprint using a real CSV export of households, giving batches, and children's check-in records.",
+        "Pay special attention to compliance boundaries that software pricing pages do not replace. Vendors do not issue IRS or legal rulings on tax-deductible receipt wording, do not certify your state or denomination's child-safety background-check procedures, do not grant CCLI or music-copyright performance licenses, and do not substitute for PCI-DSS payment compliance oversight. Treat your ChMS subscription strictly as operational software, and have qualified legal, tax, insurance, and safety advisors review receipt templates, screening workflows, and music licensing separately."
+      ],
+      "bullets": [
+        "Audit the exact invoice before paying: Verify Elvanto's annual decimal placement and $149 one-time setup fee, confirm ChurchTrac's 10% annual savings and whether +$7/mo enhanced messaging is toggled on, and check whether Flocknote Complete (+$10/mo to +$17/mo) is included.",
+        "Define your record-counting rule in writing: Ask whether archived members, children, deceased donors, or duplicated visitors count toward 40 / 50 / 75 / 100 / 125 / 200+ / 250 / 500 / 1,000 caps.",
+        "Confirm exit data portability: Require CSV/standard-format export verification for people profiles, household links, giving history, pledge tracking, and attendance logs before migrating live data.",
+        "Run one Sunday dress rehearsal: Test kids' check-in label printing, attendance marking on phones, volunteer scheduling reminders, and duplicate-profile merging with two real volunteers who did not attend the sales demo.",
+        "Separate giving processing contracts from ChMS lock-in: Knowing Tithely Giving charges 2.9% + $0.30 card, 1% + $0.30 ACH, and 3.5% + $0.30 AMEX—while Subsplash Giving and Planning Center Giving add their own processing schedules—lets you compare total annual cash outflow fairly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which ChMS has the lowest verified public price for a 100-member church in 2026?",
+      "a": "Among commercial and freemium SaaS tools with verified 2026 USD rate cards, ChMeetings costs $12/mo ($144/yr) for up to 100 people with all 16 core features included. Elvanto's 100 active-adult tier is $31.20/mo on annual billing ($374.40/yr) or $39/mo monthly ($468/yr), plus a $149 one-time setup fee. ChurchTrac covers up to 125 names at $39/mo monthly ($468/yr) or $35.10/mo annual equivalent ($421.20/yr with 10% annual savings)."
+    },
+    {
+      "q": "Why does Elvanto's annual pricing look confusing on its public page?",
+      "a": "Elvanto's site omits decimal dots on annual pricing labels. The verified effective annual rates represent a 20% discount off monthly pricing: $15.20/mo for 50 active adults ($19/mo monthly), $31.20/mo for 100 active adults ($39/mo monthly), and starting at $62.40/mo for 200+ active adults ($78/mo monthly). Always verify the formatted invoice total—including the $149 one-time setup fee—before authorizing payment."
+    },
+    {
+      "q": "Is Planning Center really free forever?",
+      "a": "Planning Center's People database is $0/mo, so small churches using only household tracking can run it without a monthly software fee. However, optional operational modules—Services, Check-Ins, Giving, and Facilities—scale modularly with paid tiers, add-ons such as Music Stand cost $5/mo, and online Giving carries payment processing fees."
+    },
+    {
+      "q": "How do ChurchTrac and Tithely All-Access compare at the $119/mo price point?",
+      "a": "Tithely lists its full All-Access suite at $119/mo ($1,428/yr annualized) alongside standalone $0/mo Online Giving (plus processing fees). ChurchTrac's unlimited-name monthly plan is also $119/mo, bundles ChMS, fund accounting, giving, check-in, and worship, and drops to $107.10/mo equivalent ($1,285.20/yr) when billed annually (10% savings), with optional enhanced messaging at +$7/mo."
+    },
+    {
+      "q": "When does a flat-fee ChMS like Breeze ($72/mo) beat attendance-band pricing?",
+      "a": "Breeze's $72/mo ($864/yr) unlimited-profile plan beats ChurchTrac's monthly billing once a church exceeds 250 names ($79/mo at 500 names; $99/mo at 1,000 names) and beats ChurchTrac's 10%-discounted annual billing ($71.10/mo at 500 names; $89.10/mo at 1,000 names) as soon as you cross above 500 names—while also eliminating active-record pruning. However, ChMeetings still remains lower on pure subscription price at unlimited people ($60/mo, $720/yr), and One Church Core costs $556.80/yr ($46.40/mo eq.) annually."
+    },
+    {
+      "q": "Is ChurchSpring the same platform listed under church-app-live on ChoirBellbird?",
+      "a": "Yes. In the ChoirBellbird directory dataset, ChurchSpring is indexed under the identifier church-app-live. Its verified 2026 rate card lists unlimited members across Sprout ($490/yr, $40.83/mo exact, $41/mo displayed, saving $98/yr vs $49/mo), Core ($990/yr, $83/mo displayed), and Enterprise ($1,490/yr, $124/mo displayed)."
+    },
+    {
+      "q": "Should a church with no dedicated IT volunteer self-host ChurchCRM or CiviCRM?",
+      "a": "Usually not. While ChurchCRM (MIT, 1,030 stars), CiviCRM (AGPL-3.0, 801 stars), and B1Admin (MIT, 177 stars) have no vendor SaaS license fee, self-hosting still requires someone dependable to handle hosting bills, backups, software updates, security patches, and email delivery. Churches without ongoing technical stewardship typically lower operational risk with a low-cost hosted plan such as ChMeetings ($0–$60/mo) or ChurchTrac ($26.10–$107.10/mo annual eq.)."
+    }
+  ],
+  "sources": [
+    { "label": "ChoirBellbird Directory Catalog (2026-12-25 Snapshot)", "url": "https://choirbellbird.windseed.app" },
+    { "label": "Planning Center Official Pricing", "url": "https://www.planningcenter.com/pricing" },
+    { "label": "ChurchTrac Official Pricing", "url": "https://www.churchtrac.com/pricing" },
+    { "label": "ChMeetings Official Pricing", "url": "https://www.chmeetings.com/pricing/" },
+    { "label": "Breeze ChMS Official Pricing", "url": "https://www.breezechms.com/pricing" },
+    { "label": "Elvanto Official Pricing", "url": "https://www.elvanto.com/pricing/" },
+    { "label": "One Church Software Official Pricing", "url": "https://www.onechurchsoftware.com/pricing" },
+    { "label": "Faith Teams Official Pricing", "url": "https://faithteams.com/pricing/" },
+    { "label": "ChurchSpring Official Pricing", "url": "https://www.churchspring.com/pricing/" },
+    { "label": "Tithely Official Pricing", "url": "https://get.tithe.ly/pricing" },
+    { "label": "Flocknote Official Pricing", "url": "https://flocknote.com/pricing/" },
+    { "label": "Subsplash Official Pricing", "url": "https://www.subsplash.com/pricing" },
+    { "label": "ChurchCRM GitHub Repository", "url": "https://github.com/ChurchCRM/CRM" },
+    { "label": "CiviCRM GitHub Repository", "url": "https://github.com/civicrm/civicrm-core" },
+    { "label": "ChurchApps B1Admin GitHub Repository", "url": "https://github.com/ChurchApps/B1Admin" },
+    { "label": "ChurchApps B1App GitHub Repository", "url": "https://github.com/ChurchApps/B1App" },
+    { "label": "EcclesiaCRM GitHub Repository", "url": "https://github.com/phili67/ecclesiacrm" },
+    { "label": "Local Church Management GitHub Repository", "url": "https://github.com/eruditewbt/local_church_management" }
+  ]
+}

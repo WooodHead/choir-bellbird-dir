@@ -1,0 +1,172 @@
+{
+  "slug": "worship-projection-livestream-and-texting-fees-2026",
+  "title": "2026 Worship Projection, Livestream, Podcast & Church Texting Fees Compared",
+  "subtitle": "A line-by-line procurement breakdown of 18 published USD rate cards across sanctuary projection, live broadcasting, sermon repurposing, podcast hosting, SMS messaging, email, room booking, and staff docs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not IRS or tax-deductible receipt legal advice, child-safety background-check compliance certification, CCLI or music copyright licensing advice, or PCI-DSS payment compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Why Sunday Morning Media and Comms Budgets Drift",
+      "paragraphs": [
+        "Most churches approve worship and communication software one emergency at a time. A pastor adds a podcast host in January, the tech director subscribes to a livestreaming tool before Easter, an office manager adds an SMS platform for snow-day alerts in winter, and the media volunteer tests a sermon-clip generator in the spring. By December, a congregation of 150 weekly attendees can easily carry six overlapping monthly invoices without realizing several vendors solve adjacent parts of the same Sunday workflow.",
+        "This 2026 procurement guide organizes published USD rate cards verified inside the ChoirBellbird directory. ChoirBellbird tracks 163 matched platforms across five church software categories: worship and media (44 platforms), giving and finance (37), church management (36), check-in and communications (34), and clean-SPDX open-source ministry tools (12). Within those 163 listings, 36 carry transparent published USD rate cards (23 commercial and 13 freemium), 115 are quote-led or custom, and 48 rely on modeled estimates. Every dollar figure in this report comes strictly from the 36 published rate cards rather than sales rumors or modeled guesses.",
+        "For church boards, the real cost trap is rarely the entry subscription on a pricing page. It is the mismatch between billing unit and congregation growth. Some vendors charge flat workspace tiers regardless of how many volunteers log in, some scale per campus, some charge per user seat, and texting vendors charge by message credits or SMS volume. Before renewing any annual contract, compare the billing unit, annual-versus-monthly discount, and hidden operational tasks each tool leaves on your team."
+      ],
+      "bullets": [
+        "Per-campus licensing (Proclaim, BoxCast, Skedda) rewards single-site congregations with large volunteer teams but multiplies when a church plants a second venue.",
+        "Per-user licensing (StreamYard, Ecamm Live, Riverside, Notion) looks cheap for one media producer and climbs quickly once pastors, assistants, and campus directors each need login access.",
+        "Flat-tier plans (Castr, Switcher Studio, SermonShots, Buzzsprout, Transistor, Captivate, Ministry Pass, Pulpit AI, SlickText, Brevo) tie price to storage, streaming bitrate, SMS credits, or asset bundles.",
+        "Attendance or credit tiers (Text In Church, Flocknote, ChurchTrac messaging add-on) expand alongside congregation size and seasonal campaign bursts such as Easter or VBS."
+      ]
+    },
+    {
+      "heading": "Worship Projection and Sermon Prep Bundles",
+      "paragraphs": [
+        "Sanctuary presentation software sits at the front of every weekend service. Among commercial church-focused presentation rate cards verified in our catalog, Proclaim publishes clear flat campus pricing at $269.99/yr ($22.50/mo equivalent), saving $53.89/yr compared with paying $26.99/mo month-to-month. Churches that need expanded capabilities step up to Proclaim Pro at $399.99/yr ($33.33/mo). Because Proclaim includes unlimited seats per church, a volunteer team of twelve slide builders and lyric operators pays the same fee as a solo worship pastor building decks on Saturday night.",
+        "Presentation licensing never replaces copyright licensing. Even after buying Proclaim or adopting a free GPL-3.0 desktop alternative like FreeShow (1,451 GitHub stars), every congregation must independently verify song reproduction, projection, and livestream rights through its own licensing providers. Keep music copyright compliance budgets in a separate accounting line from software subscriptions so board members do not mistake a media suite renewal for legal permission to stream lyrics.",
+        "Separate from slide projection, sermon preparation and graphic series platforms carry much higher annual tickets. Ministry Pass starts at $499/yr ($41.58/mo) or $49/mo monthly on Starter, climbs to $899/yr ($99/mo monthly) on Plus, and reaches $1,199/yr ($199/mo monthly) on Pro. Notice how steep the monthly penalty is on Plus and Pro: paying month-to-month instead of annually creates large budget leakage for churches that know they will preach every Sunday all year. Pulpit AI occupies the sermon-repurposing layer rather than pre-built series graphics, publishing Starter at $421.20/yr ($35.10/mo) or $39/mo monthly, Plus at $637.20/yr ($59/mo monthly), and Pro at $1,393.20/yr ($129/mo monthly).",
+        "Pairing Proclaim Standard ($269.99/yr) with Ministry Pass Starter ($499/yr) and Pulpit AI Starter ($421.20/yr) brings an annual worship-and-sermon content stack to $1,190.19/yr before streaming or texting even begins. Churches with a smaller teaching budget should audit whether staff truly use ready-made series art and automated sermon summaries every single week, or whether two seasonal month-to-month sprints cover Easter and Advent for far less cash."
+      ],
+      "table": {
+        "headers": ["Platform", "Role", "Billing Unit", "Annual Rate", "Monthly Rate", "Higher Published Tiers"],
+        "rows": [
+          ["Proclaim", "Church presentation", "Per campus", "$269.99/yr ($22.50/mo)", "$26.99/mo", "Pro $399.99/yr ($33.33/mo); unlimited seats"],
+          ["Ministry Pass", "Sermon series & prep", "Flat tier", "$499/yr ($41.58/mo)", "$49/mo", "Plus $899/yr ($99/mo); Pro $1,199/yr ($199/mo)"],
+          ["Pulpit AI", "Sermon repurposing", "Flat tier", "$421.20/yr ($35.10/mo)", "$39/mo", "Plus $637.20/yr ($59/mo); Pro $1,393.20/yr ($129/mo)"],
+          ["SermonShots", "Sermon video clips", "Flat tier", "$0 free / $636/yr ($53/mo)", "$63/mo", "Higher tiers $57/$67 and $87/$97 per month"]
+        ]
+      }
+    },
+    {
+      "heading": "Livestreaming and Multi-Camera Broadcasting Rates",
+      "paragraphs": [
+        "Livestreaming shows the widest price spread in our entire worship-media category. Entry tools start at $0/mo or under $20/mo, while turnkey church-streaming platforms reach $449/mo billed annually ($499/mo monthly). That gap reflects two completely different production models: dedicated browser or Mac/iOS switching tools that expect your volunteer to handle YouTube or Facebook embedding, versus scheduled church broadcast services that bundle end-to-end reliability controls, automated streams, and dedicated support.",
+        "On the turnkey end, BoxCast prices per campus with Essential at $109/mo billed annually ($119/mo monthly). Higher plans sit at $169/$189, $249/$279, and $449/$499 per month (annual vs. monthly). Over twelve months at the Essential annual price, a congregation spends $1,308/yr before hardware encoders. For churches without a trained tech director—or congregations relying on automated Sunday start-and-stop scheduling—predictable broadcast reliability may justify that premium. For a 60-person church already running OBS Studio on a dependable desktop, BoxCast Essential alone exceeds the combined annual cost of Proclaim, Castr Starter, and Buzzsprout's base tier.",
+        "Mid-tier and creator-focused tools cut streaming license fees sharply. StreamYard operates a freemium model with a $0/mo free tier, Core at $14/mo billed annually ($18/mo monthly), and higher tiers at $35/$44 and $68/$88 per month. Castr focuses on multistreaming relay and video hosting under flat tiers: Starter is $199.99/yr ($16.67/mo) or $19.99/mo monthly, Standard is $41.67/$49.99 per month, and Pro is $166.67/$199.99 per month. Notice how Castr Starter undercuts BoxCast Essential by more than $90/mo when the church brings its own encoder such as OBS Studio.",
+        "Desktop and mobile switcher apps offer another route for multi-camera Sundays without bulky capture cards. Ecamm Live (Mac-focused production) lists Standard at $16/mo billed annually ($192/yr, saving 20% versus $20/mo) and Pro at $32/mo billed annually ($384/yr). Switcher Studio (iOS multi-camera production) publishes an entry annual plan at $270/yr ($23/mo displayed; $22.50/mo exact division) versus $45/mo monthly, with Pro at $540/yr ($45/mo) and higher monthly tiers up to $79/mo. Note the sharp annual savings on Switcher Studio: the entry annual rate halves the entry monthly price over twelve months."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "Billing Unit", "Entry Annual", "Entry Monthly", "Scale Tiers (Annual / Monthly)"],
+        "rows": [
+          ["BoxCast", "Commercial", "Per campus", "$109/mo", "$119/mo", "$169/$189, $249/$279, $449/$499 per month"],
+          ["StreamYard", "Freemium", "Per user", "$0 free / $14/mo Core", "$18/mo Core", "$35/$44 and $68/$88 per month"],
+          ["Castr", "Commercial", "Flat tier", "$16.67/mo ($199.99/yr)", "$19.99/mo", "Standard $41.67/$49.99; Pro $166.67/$199.99"],
+          ["Ecamm Live", "Commercial", "Per user", "$16/mo ($192/yr)", "$20/mo", "Pro $32/mo annual ($384/yr)"],
+          ["Switcher Studio", "Commercial", "Flat tier", "$22.50/mo ($270/yr)", "$45/mo", "Pro $540/yr ($45/mo); monthly up to $79/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Sermon Clips, Remote Recording, and Podcast Hosting",
+      "paragraphs": [
+        "Most churches turn one Sunday message into audio podcasts, midweek interviews, and vertical social clips. Buying dedicated tools for each step looks affordable individually, yet subscriptions compound quickly once three or four media apps renew simultaneously. Comparing published rate cards side by side makes it clear when one flat-tier host beats another.",
+        "For dedicated sermon podcast hosting, three commercial rate cards dominate verified church comparisons. Buzzsprout lists simple published monthly tiers at $15/mo, $25/mo, and $30/mo. Captivate starts at $17/mo billed annually ($19/mo monthly), with higher plans at $44/mo and $90/mo. Transistor charges flat pricing with unlimited shows per account: Starter is $19/mo, Professional is $49/mo, and Business is $99/mo. That unlimited-show rule matters for larger congregations or multi-campus churches producing a main Sunday sermon feed, a youth podcast, a women's ministry devotional, and a pastor Q&A feed under one roof—Transistor keeps all four feeds inside the same $19/mo Starter account.",
+        "Remote recording and sermon clip automation serve different workflows. Riverside targets remote guest interviews, devotionals, and podcast recording with Standard at $24/mo billed annually ($288/yr) or $29/mo monthly, Pro at $34/$39, and Grow at $79/$99. SermonShots specializes in slicing Sunday sermon recordings into shareable video clips and social assets: it offers a $0 free starter, Standard at $53/mo billed annually ($636/yr) or $63/mo monthly, plus higher tiers at $57/$67 and $87/$97 per month.",
+        "Before approving both Pulpit AI Starter ($421.20/yr) and SermonShots Standard ($636/yr) totaling $1,057.20/yr, ask your communications team for a 60-day output audit. How many vertical clips actually reached non-members, and how many sermon guides were downloaded by small-group leaders? For many smaller congregations, keeping audio on Buzzsprout ($15/mo) or Transistor ($19/mo) while cutting clips manually inside free desktop editors frees $1,057.20/yr in software fees for visitor follow-up or benevolence."
+      ],
+      "bullets": [
+        "Choose Buzzsprout ($15/$25/$30/mo) when your church runs one straightforward weekly sermon podcast and wants predictable flat monthly bills.",
+        "Choose Transistor ($19/$49/$99/mo) when you expect multiple ministry shows, bilingual sermon feeds, or separate campus podcasts under one account.",
+        "Choose Captivate ($17/mo annual / $19/mo monthly; higher tiers $44 and $90/mo) if you prefer annual savings at entry level with structured growth steps.",
+        "Evaluate Riverside ($24/mo annual / $29/mo monthly) separately from sermon hosting—it records remote guests cleanly, yet you still need a podcast host to syndicate RSS feeds.",
+        "Audit SermonShots ($53/mo annual) alongside Pulpit AI ($35.10/mo annual) before paying twice for overlapping sermon-repurposing features."
+      ]
+    },
+    {
+      "heading": "Texting, Email, Facility Booking, and Team Workspaces",
+      "paragraphs": [
+        "Communication and campus coordination tools often hide larger annual swings than livestreaming because message credits, SMS volume, and room counts climb alongside real attendance. Comparing dedicated church texting suites against general email, SMS, room-booking, and wiki platforms exposes where specialized church features are worth paying for—and where lightweight alternatives cut costs dramatically.",
+        "Text In Church is built specifically around church guest follow-up and automated workflows. CORE (1.25K credits) is $350/yr ($30/mo displayed; $29.17/mo exact), saving $70/yr versus $35/mo month-to-month. PLUS is $450/yr ($38/mo displayed versus $45/mo monthly), and higher credit bundles start at $50+/mo. For congregations focused on raw SMS campaign volume rather than pre-built visitor follow-up templates, SlickText starts at $29/mo ($290/yr annual, or $24.17/mo equivalent) and scales steeply across $49, $79, $129, $169, $319, $579, and $939/mo by SMS volume. Notice the risk: high-volume Sunday reminder blasts can jump a SlickText bill across multiple tiers inside a single quarter.",
+        "Email newsletters and mass church updates cost substantially less than SMS when managed cleanly. Brevo provides a $0/mo free sending tier, Starter at $9/mo ($97/yr annual; $8.08/mo equivalent), and Standard at $18/mo ($194/yr annual). Congregations that already track member records in an all-in-one ChMS should compare standalone texting against bundled options first. In our verified directory data, ChurchTrac offers enhanced messaging as a +$7/mo add-on, while Flocknote stays free forever up to 40 members ($0/mo) before rising (for example, a larger church Starter sample observed at $75/mo, with Complete add-ons ranging +$10/mo to +$17/mo). Never purchase a $350/yr–$450/yr SMS tool before confirming whether your existing ChMS add-on covers the same Sunday reminders.",
+        "Facility scheduling and internal staff knowledge round out the communications stack. Skedda publishes dedicated room and facility booking plans starting at $99/mo per campus, rising through $149, $199, $249, and $349/mo for larger layouts. That $1,188/yr entry floor makes sense for busy multi-wing buildings renting classrooms to nonprofits or community groups, yet it is heavy for a single-hall church that only books three Bible study rooms per week. For internal sermon calendars, volunteer SOPs, and event checklists, Notion lists a $0 free personal workspace and Plus at $8/mo per member billed annually ($10/mo monthly). Remember that Notion's per-user math multiplies quickly: ten staff and ministry leads on Plus cost $80/mo billed annually ($960/yr), whereas keeping sensitive volunteer docs in restricted seats keeps costs contained."
+      ],
+      "table": {
+        "headers": ["Platform", "Category", "Billing Unit", "Entry Annual", "Entry Monthly", "Scale / Notable Tiers"],
+        "rows": [
+          ["Text In Church", "Church SMS & guest flow", "Attendance / credit", "$350/yr CORE ($29.17/mo)", "$35/mo CORE", "PLUS $450/yr ($45/mo); larger bundles $50+/mo"],
+          ["SlickText", "SMS volume messaging", "Flat tier (volume)", "$290/yr ($24.17/mo)", "$29/mo", "$49, $79, $129, $169, $319, $579, $939/mo"],
+          ["Brevo", "Email & campaigns", "Flat tier", "$0 free / $97/yr Starter", "$9/mo Starter", "Standard $18/mo ($194/yr annual)"],
+          ["Skedda", "Room & facility booking", "Per campus", "$99/mo", "$99/mo", "$149, $199, $249, and $349/mo"],
+          ["Notion", "Staff wiki & SOPs", "Per user", "$0 free / $8/mo Plus", "$10/mo Plus", "Multiplies per paid member seat"]
+        ]
+      }
+    },
+    {
+      "heading": "Three Real-World Stack Budgets Built From Verified Rate Cards",
+      "paragraphs": [
+        "Individual rate cards only tell half the story. Church treasurers approve full annual stacks. Below are three realistic annual software bundles constructed strictly from published annual entry prices verified in this guide—with zero fabricated server fees, zero guessed discounts, and clear notes on excluded expenses such as music licensing, hardware, and SMS overages.",
+        "Profile A serves a lean 80-person church plant with one Mac or Windows booth PC and a volunteer media helper. By pairing FreeShow (GPL-3.0, $0 license) and OBS Studio (GPL-2.0, $0 license) with StreamYard Core ($14/mo annual, $168/yr), Buzzsprout base tier ($15/mo, $180/yr), and Brevo's $0/mo free email tier, core annual software licensing stays at $348/yr. Upgrading to Proclaim ($269.99/yr) replaces volunteer presentation onboarding with commercial support while keeping total licensing at $617.99/yr.",
+        "Profile B represents a growing 200-person single-campus congregation investing in reliable media delivery and systematic visitor texting. Combining Proclaim ($269.99/yr), Castr Starter ($199.99/yr), Transistor Starter ($19/mo, $228/yr), Text In Church CORE ($350/yr), Brevo Starter ($97/yr), and Notion Plus for 3 paid staff seats ($288/yr at $8/mo per member annual) totals $1,432.98/yr. Notice that switching from BoxCast Essential ($1,308/yr) to Castr Starter ($199.99/yr) with volunteer-run OBS saves $1,108.01/yr—nearly paying for the entire rest of the communications stack.",
+        "Profile C fits a multi-ministry 400+ attendee campus prioritizing turnkey broadcast stability, weekly sermon repurposing, and structured room scheduling. Combining Proclaim Pro ($399.99/yr), BoxCast Essential ($1,308/yr at $109/mo annual), Ministry Pass Starter ($499/yr), Pulpit AI Starter ($421.20/yr), SermonShots Standard ($636/yr), Transistor Professional ($49/mo, $588/yr), Text In Church PLUS ($450/yr), Skedda entry ($99/mo, $1,188/yr), and Notion Plus for 5 paid seats ($480/yr) reaches $5,970.19/yr. Even before upgrading BoxCast beyond Essential, that annual figure makes clear why finance committees should require written justification for every overlapping content subscription."
+      ],
+      "table": {
+        "headers": ["Budget Profile", "Included Verified Subscriptions (Annual Basis)", "Annual Total (USD)", "Primary Cost Driver"],
+        "rows": [
+          ["Profile A: Lean Plant (~80)", "StreamYard Core ($168) + Buzzsprout ($180) + Brevo Free ($0); add FreeShow/OBS ($0)", "$348.00/yr", "Low fixed base; volunteer setup time"],
+          ["Profile B: Growing (~200)", "Proclaim ($269.99) + Castr Starter ($199.99) + Transistor ($228) + Text In Church CORE ($350) + Brevo Starter ($97) + Notion Plus ×3 ($288)", "$1,432.98/yr", "SMS follow-up credits & staff seats"],
+          ["Profile C: Full Campus (400+)", "Proclaim Pro ($399.99) + BoxCast Essential ($1,308) + Ministry Pass Starter ($499) + Pulpit AI Starter ($421.20) + SermonShots Standard ($636) + Transistor Pro ($588) + Text In Church PLUS ($450) + Skedda ($1,188) + Notion Plus ×5 ($480)", "$5,970.19/yr", "Turnkey broadcast, room booking & content stack"]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist Before Renewing 2026 Contracts",
+      "paragraphs": [
+        "Before signing any annual agreement or renewing an expiring credit card subscription, walk through five concrete checks with your worship leader, communications coordinator, and treasurer. Simple spreadsheet discipline prevents double-paying for overlapping functions and keeps volunteer handoffs smooth when a tech leader moves away.",
+        "First, confirm actual billing cadence and cancellation windows. Notice how Switcher Studio drops from $45/mo monthly to $270/yr annual, while Ministry Pass Plus jumps from $899/yr annual to $99/mo monthly. Pay annually only for tools your church has already tested for 60 continuous days with real Sunday volunteers.",
+        "Second, separate mandatory church software from replaceable convenience apps. Presentation slides, live encoding, and guest texting directly support weekly worship and visitor retention. Overlapping AI clip apps, duplicate room-booking software, and oversized SMS tiers should compete against direct ministry outcomes during budget season. Third, remember that open-source tools audited in our companion report can replace specific license lines—such as FreeShow for slides, OBS Studio for encoding, Owncast for self-hosted video, Plunk for self-hosted email, or Easy!Appointments for booking—whenever your church has a dependable technical steward."
+      ],
+      "bullets": [
+        "Check seat multiplication: confirm whether every volunteer needs a paid seat (Notion, StreamYard, Ecamm Live, Riverside) or whether the platform grants unlimited seats per campus (Proclaim).",
+        "Audit SMS opt-in and carrier rules separately: commercial pricing covers software credits, not legal compliance with local messaging consent rules.",
+        "Confirm hardware and copyright exclusions: software rate cards exclude cameras, capture cards, microphones, VPS hosting, and CCLI or music streaming licenses.",
+        "Review annual renewal dates 30 days ahead so unused monthly add-ons do not silently auto-renew for another twelve months."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does Proclaim cost less per team than per-user streaming tools as our volunteer roster grows?",
+      "a": "Proclaim uses per-campus church licensing ($269.99/yr, or $399.99/yr for Pro) with unlimited seats per church. By contrast, per-user platforms such as StreamYard, Ecamm Live, Riverside, and Notion tie paid capabilities to individual member seats, so total annual spending rises as more pastors and volunteers need login access."
+    },
+    {
+      "q": "Should a small church pick BoxCast or a Castr + OBS Studio setup?",
+      "a": "BoxCast Essential costs $109/mo billed annually ($119/mo monthly) and suits churches that want scheduled, turnkey church broadcasting with minimal booth troubleshooting. Castr Starter costs $199.99/yr ($16.67/mo) or $19.99/mo monthly and works well when a reliable volunteer already operates OBS Studio and embeds the player manually."
+    },
+    {
+      "q": "Which podcast host is more economical if our church publishes three or four separate ministry feeds?",
+      "a": "Transistor includes unlimited shows per account on Starter ($19/mo), Professional ($49/mo), and Business ($99/mo), which helps multi-ministry or bilingual congregations consolidate several feeds under one bill. Buzzsprout ($15, $25, $30/mo) and Captivate ($17/mo annual / $19/mo monthly; higher tiers $44 and $90/mo) also offer clear flat tiers, so compare total storage and show limits against your actual publishing cadence."
+    },
+    {
+      "q": "How do Text In Church and SlickText differ in pricing risk?",
+      "a": "Text In Church sells church-focused credit bundles starting with CORE (1.25K credits) at $350/yr ($30/mo displayed; $29.17/mo exact) or $35/mo monthly, and PLUS at $450/yr ($45/mo monthly). SlickText starts lower at $29/mo ($290/yr annual) but scales steeply across $49, $79, $129, $169, $319, $579, and $939/mo by SMS volume, creating sharper jump risk during high-frequency announcement months."
+    },
+    {
+      "q": "Is Skedda worth $99/mo for a church with only a few weekly study groups?",
+      "a": "Skedda starts at $99/mo and rises through $149, $199, $249, and $349/mo per campus. That investment pays off when complex multi-room rentals, community bookings, or conflict rules save hours of weekly office administration. Small single-building churches with light calendars often start with free scheduling tools or self-hosted Easy!Appointments before committing $1,188/yr."
+    },
+    {
+      "q": "Do published worship software rate cards include CCLI or music copyright streaming licenses?",
+      "a": "No. Presentation, livestreaming, podcasting, and sermon-clip subscriptions cover software access only. Every congregation must secure and verify applicable song reproduction, lyric projection, and streaming licenses separately through qualified copyright licensing bodies and legal counsel."
+    }
+  ],
+  "sources": [
+    { "label": "Proclaim Pricing", "url": "https://proclaim.logos.com/pricing" },
+    { "label": "BoxCast Pricing", "url": "https://www.boxcast.com/pricing" },
+    { "label": "StreamYard Pricing", "url": "https://streamyard.com/pricing" },
+    { "label": "Castr Pricing", "url": "https://castr.com/pricing/" },
+    { "label": "Ecamm Live Pricing", "url": "https://www.ecamm.com/pricing/" },
+    { "label": "Switcher Studio Pricing", "url": "https://www.switcherstudio.com/pricing" },
+    { "label": "SermonShots Pricing", "url": "https://sermonshots.com/pricing/" },
+    { "label": "Buzzsprout Pricing", "url": "https://www.buzzsprout.com/pricing" },
+    { "label": "Transistor Pricing", "url": "https://transistor.fm/pricing/" },
+    { "label": "Captivate Pricing", "url": "https://www.captivate.fm/pricing" },
+    { "label": "Riverside Pricing", "url": "https://riverside.fm/pricing" },
+    { "label": "Ministry Pass Pricing", "url": "https://ministrypass.com/pricing/" },
+    { "label": "Pulpit AI Pricing", "url": "https://pulpitai.com/pricing" },
+    { "label": "Text In Church Pricing", "url": "https://textinchurch.com/pricing/" },
+    { "label": "SlickText Pricing", "url": "https://www.slicktext.com/pricing.php" },
+    { "label": "Skedda Pricing", "url": "https://www.skedda.com/pricing" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" }
+  ]
+}

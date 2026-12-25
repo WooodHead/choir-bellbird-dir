@@ -1,0 +1,385 @@
+{
+  "slug": "church-online-giving-and-accounting-fees-2026",
+  "title": "2026 Church Online Giving and Accounting Fees Guide",
+  "subtitle": "How to compare published USD transaction fees, platform markups, tip-supported free tools, donor CRM tiers, and fund accounting subscriptions without understating annual net cost.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not IRS or tax-deductible receipt legal advice, child-safety background-check compliance certification, CCLI or music copyright licensing advice, or PCI-DSS payment compliance sign-off.",
+  "sections": [
+    {
+      "heading": "1. Why Headline '$0/mo' Giving Prices Mislead Finance Committees",
+      "paragraphs": [
+        "Every year, church treasurers discover that a '$0/mo' online giving tool can easily become the single largest software line item in the annual budget once percentage fees hit recurring tithes. Within ChoirBellbird's 163 verified 1:1 ministry platforms (catalog snapshot 2026-12-25), giving and finance is the second-largest category with 37 tracked products—sitting inside a broader pool where 36 platforms publish USD rate cards (23 commercial, 13 freemium), 115 rely on custom quotes, and 48 carry modeled benchmarks.",
+        "The core procurement mistake is mixing three completely different fee layers into one number: (1) monthly software subscription fees, (2) vendor platform fees charged as a percentage of gifts, and (3) underlying payment-processor charges (credit card, debit, AMEX, or ACH bank transfers). Zeffy charges $0/mo and deducts zero platform or card fees because optional donor tips sustain the platform; Givebutter funds its $0/mo Core fundraising and CRM via donor tips while charging $29–$129/mo for Plus tiers; Donorbox discloses a percentage platform fee on top of separate payment-processor charges; and Tithely Giving publishes all-in transaction percentages for card, ACH, and AMEX.",
+        "This guide examines nine verified platforms strictly from published 2026 USD rate cards: Tithely Giving, Donorbox, Givebutter, Zeffy, GivingFuel, CauseVox, Little Green Light, MoneyMinder, and One Church Software Financial-only, with brief context on bundled giving inside Breeze, ChurchTrac, Planning Center, and Subsplash. Every vendor rate matches its published page verbatim; scenario totals and break-even points are calculated arithmetically and clearly labeled as examples."
+      ],
+      "bullets": [
+        "Separate giving software from ledger software: Collecting gifts online and closing monthly fund-accounting books are separate tasks; confirm whether your treasurer still needs MoneyMinder ($299/yr) or One Church Financial-only ($36/mo / $345.60/yr).",
+        "Watch platform fees versus processing fees: Never compare a Donorbox platform-only percentage (2.95%–3.95% Standard; 1.75%–2% Pro) directly against a Tithely combined card rate (2.9% + $0.30) without adding the underlying payment processor's quote.",
+        "Donor-tip models require board review: Tip-funded platforms (Zeffy and Givebutter Core) protect net ministry proceeds, so committees should test how checkout tip prompts look to regular congregants before rolling them out church-wide."
+      ]
+    },
+    {
+      "heading": "2. Master 2026 Online Giving & Fundraising Rate-Card Summary",
+      "paragraphs": [
+        "The table below lines up every published online-giving and fundraising fee card covered in this guide alongside three widely encountered ChMS-bundled giving baselines (Subsplash Giving, Planning Center, and Breeze). Note that fixed monthly fees dominate high-volume campaigns at GivingFuel Pro ($299/mo) and CauseVox ($600–$1,250/mo), whereas low-volume parishes usually gravitate toward $0/mo entry plans."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Plan",
+          "Monthly Base Fee",
+          "Annual Prepay / Equiv.",
+          "Published Fee / Funding Model",
+          "Key Scope, Limits & Add-Ons"
+        ],
+        "rows": [
+          [
+            "Tithely — Online Giving",
+            "$0/mo",
+            "$0/yr base",
+            "2.9% + $0.30 card; 1% + $0.30 ACH; 3.5% + $0.30 AMEX",
+            "Full Tithely All-Access suite listed at $119/mo"
+          ],
+          [
+            "Donorbox — Standard",
+            "$0/mo",
+            "$0/yr base",
+            "2.95%–3.95% platform fee (+ separate processor fee)",
+            "Includes 5 team members; verify external processor rate"
+          ],
+          [
+            "Donorbox — Pro",
+            "$150/mo",
+            "$1,800/yr (monthly×12)",
+            "1.75%–2% platform fee (+ separate processor fee)",
+            "Live Kiosk add-on $80/mo or $820/yr first device"
+          ],
+          [
+            "Givebutter — Core",
+            "$0/mo",
+            "$0/yr base",
+            "Donor-tip supported Core fundraising & CRM",
+            "Optional Plus tiers billed annually below"
+          ],
+          [
+            "Givebutter — Plus Tiers",
+            "Billed annually",
+            "$348 / $948 / $1,548/yr",
+            "$29, $79, and $129/mo billed annually",
+            "Confirm current optional-tip & processor terms at checkout"
+          ],
+          [
+            "Zeffy — All-in Fundraising",
+            "$0/mo",
+            "$0/yr base",
+            "100% free: zero platform or card fees deducted",
+            "Funded by voluntary donor tips at checkout"
+          ],
+          [
+            "GivingFuel — Starter / Growth / Pro",
+            "$9 / $59 / $299/mo",
+            "$108 / $708 / $3,588/yr (monthly×12)",
+            "Plus payment processing (varies by processor)",
+            "Starter $9/mo carries a volume limit — verify cap"
+          ],
+          [
+            "CauseVox — Starter / Pro / Enterprise",
+            "$0 / $600 / $1,250/mo",
+            "$0 / $7,200 / $15,000/yr",
+            "Tiered campaign platform subscription",
+            "Built for larger fundraising campaigns; check processor terms"
+          ],
+          [
+            "Subsplash — Giving (context)",
+            "$0/mo",
+            "$0/yr base",
+            "Plus payment processing fees",
+            "Custom mobile app and media suites are quote-led"
+          ],
+          [
+            "Breeze ChMS (context)",
+            "$72/mo",
+            "$864/yr (no annual discount)",
+            "Free online giving integration inside ChMS",
+            "Unlimited users & member profiles; optional suites higher"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Real Transaction Math on Tithely Giving Published Rates",
+      "paragraphs": [
+        "Because every Tithely Giving gift combines a percentage fee with a flat $0.30 charge, average gift size changes the effective percentage cost more than most committees realize. On a small $25 gift, that $0.30 fixed portion equals 1.20% all by itself, lifting a standard card donation to $1.03 in fees (4.12% effective, rounded to nearest cent). On a $500 gift, the same $0.30 fixed fee shrinks to just 0.06%, bringing standard card cost down to 2.96% effective.",
+        "Channel mix matters even more than gift size. Switching recurring givers from standard credit/debit cards (2.9% + $0.30) to ACH bank transfers (1% + $0.30) cuts total fees by nearly 60% on a $100 donation ($1.30 vs $3.20)—saving $190/mo ($2,280/yr) on $10,000/mo of giving modeled as 100 gifts of $100, and saving $950/mo ($11,400/yr) at $50,000/mo (500 gifts of $100). Conversely, AMEX donations (3.5% + $0.30) add $0.60 per $100 gift over standard cards, costing $3,800 on $100,000 of volume modeled in $100 gifts versus $3,200 on standard cards and $1,300 on ACH.",
+        "All rows in Table 2 below are calculated arithmetically from Tithely Giving's published 2026 rates without assuming donor-covered fee toggles. If your church enables optional donor-covers-fee prompts and half of donors opt in, your net fee expense shifts proportionally—verify local reporting rules with your accountant before classifying fee offsets as part of tax-deductible receipts."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative Gift / Monthly Volume",
+          "Card (2.9% + $0.30): Fee / Net / %",
+          "ACH (1% + $0.30): Fee / Net / %",
+          "AMEX (3.5% + $0.30): Fee / Net / %",
+          "ACH Savings vs Card"
+        ],
+        "rows": [
+          [
+            "$25 single gift",
+            "$1.03 / $23.97 (4.12%)",
+            "$0.55 / $24.45 (2.20%)",
+            "$1.18 / $23.82 (4.72%)",
+            "$0.48 per gift"
+          ],
+          [
+            "$100 single gift",
+            "$3.20 / $96.80 (3.20%)",
+            "$1.30 / $98.70 (1.30%)",
+            "$3.80 / $96.20 (3.80%)",
+            "$1.90 per gift"
+          ],
+          [
+            "$500 single gift",
+            "$14.80 / $485.20 (2.96%)",
+            "$5.30 / $494.70 (1.06%)",
+            "$17.80 / $482.20 (3.56%)",
+            "$9.50 per gift"
+          ],
+          [
+            "$10,000/mo (100 × $100)",
+            "$320.00 / $9,680.00 (3.20%)",
+            "$130.00 / $9,870.00 (1.30%)",
+            "$380.00 / $9,620.00 (3.80%)",
+            "$190.00/mo ($2,280/yr)"
+          ],
+          [
+            "$25,000/mo (250 × $100)",
+            "$800.00 / $24,200.00 (3.20%)",
+            "$325.00 / $24,675.00 (1.30%)",
+            "$950.00 / $24,050.00 (3.80%)",
+            "$475.00/mo ($5,700/yr)"
+          ],
+          [
+            "$50,000/mo (500 × $100)",
+            "$1,600.00 / $48,400.00 (3.20%)",
+            "$650.00 / $49,350.00 (1.30%)",
+            "$1,900.00 / $48,100.00 (3.80%)",
+            "$950.00/mo ($11,400/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Donorbox Platform-Fee Break-Even and Tip-Funded Alternatives",
+      "paragraphs": [
+        "Donorbox is a classic example of why committees must model monthly volume before picking between a $0/mo tier and a $150/mo subscription. On Donorbox Standard ($0/mo, up to 5 team members), published platform fees range from 2.95% to 3.95%. On Donorbox Pro ($150/mo), published platform fees drop to 1.75%–2%. Note carefully: both ranges represent Donorbox's platform fee only—separate third-party payment-processor fees apply on top and are not published inside this verified dataset.",
+        "Running exact break-even arithmetic on the platform-fee layer alone clarifies when Pro pays for itself. Comparing the lower endpoints (2.95% Standard vs $150/mo + 1.75% Pro), the 1.20 percentage-point spread breaks even at exactly $12,500/mo in eligible volume ($150 ÷ 0.012 = $12,500). Comparing the higher endpoints (3.95% Standard vs $150/mo + 2.00% Pro), the 1.95 percentage-point spread breaks even at roughly $7,692.31/mo ($150 ÷ 0.0195). Churches adding lobby tap-to-give hardware must also price Donorbox Live Kiosk separately: $80/mo ($960/yr annualized) or $820/yr prepay for the first device, saving $140/yr with annual billing.",
+        "Tip-supported competitors invert this arithmetic completely. Zeffy keeps software and checkout deductions at $0/mo and 0% deducted from the church's gift—funded entirely by voluntary donor tips at checkout. Givebutter's Core fundraising and CRM are likewise $0/mo (donor-tip supported), while teams wanting advanced tools can upgrade to Plus tiers at $29, $79, or $129/mo billed annually ($348, $948, and $1,548/yr). Both models can save thousands of dollars annually at $10,000–$50,000/mo in giving, though pastors and boards should test donor comfort with optional checkout tip screens—especially older congregants who may mistake a suggested platform tip for a church fee."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Giving Volume",
+          "Donorbox Standard Platform Fee (2.95%–3.95%)",
+          "Donorbox Pro Total Platform Cost ($150 + 1.75%–2%)",
+          "Cheaper Tier (Platform Layer Only)",
+          "Live Kiosk Annualized Note"
+        ],
+        "rows": [
+          [
+            "$5,000/mo",
+            "$147.50 – $197.50",
+            "$237.50 – $250.00",
+            "Standard wins at both ends",
+            "First device: $820/yr vs $960/yr monthly"
+          ],
+          [
+            "$7,692.31/mo (high-end BE)",
+            "$226.92 – $303.85",
+            "$284.62 – $303.85",
+            "Ties at 3.95% vs 2.00%; Std lower at 2.95%",
+            "Annual prepay saves $140/yr per device"
+          ],
+          [
+            "$10,000/mo",
+            "$295.00 – $395.00",
+            "$325.00 – $350.00",
+            "Mixed: Std lower at 2.95%; Pro lower at 3.95%",
+            "Confirm device hardware cost separately"
+          ],
+          [
+            "$12,500/mo (low-end BE)",
+            "$368.75 – $493.75",
+            "$368.75 – $400.00",
+            "Ties at 2.95% vs 1.75%; Pro lower at 3.95%",
+            "Processor fees excluded from both columns"
+          ],
+          [
+            "$20,000/mo",
+            "$590.00 – $790.00",
+            "$500.00 – $550.00",
+            "Pro wins by $90 – $240/mo",
+            "Save $1,080 – $2,880/yr on platform layer"
+          ],
+          [
+            "$30,000/mo",
+            "$885.00 – $1,185.00",
+            "$675.00 – $750.00",
+            "Pro wins by $210 – $435/mo",
+            "Save $2,520 – $5,220/yr on platform layer"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Fixed-Subscription Giving Platforms: GivingFuel and CauseVox",
+      "paragraphs": [
+        "Some ministries prefer paying a predictable software subscription rather than relying on donor tips or percentage platform markups. GivingFuel offers three published monthly entry points: Starter at $9/mo ($108/yr annualized, subject to a volume limit—verify the exact cap directly with the vendor before launching a capital campaign), Growth at $59/mo ($708/yr annualized), and Pro at $299/mo ($3,588/yr annualized), each plus underlying payment processing fees.",
+        "CauseVox targets organized campaign and peer-to-peer fundraising teams rather than routine Sunday tithes. Its Starter plan is $0/mo, giving smaller nonprofits or church missions trips a free starting workspace, while its Pro campaign suite climbs sharply to $600/mo ($7,200/yr) and Enterprise sits at $1,250/mo ($15,000/yr). Unless your ministry executes multi-donor peer-to-peer capital campaigns that actually earn back $7,200–$15,000 in annual license expense, standard church-giving or tip-supported tools remain far more cost-effective."
+      ],
+      "bullets": [
+        "Check GivingFuel's Starter limit before December giving peaks: Year-end contributions often push churches past low-volume caps unexpectedly, triggering an upgrade to Growth ($59/mo) or Pro ($299/mo).",
+        "Match CauseVox to campaign revenue, not general overhead: Treat $600/mo ($7,200/yr) or $1,250/mo ($15,000/yr) as dedicated capital-campaign infrastructure with measurable return targets.",
+        "Always check payout timing and dispute fees: Regardless of software tier, treasurers should confirm ACH settlement speed, chargeback fees, and bank-account verification steps inside the payment processor agreement."
+      ]
+    },
+    {
+      "heading": "6. Donor CRM and Fund Accounting Subscriptions Compared",
+      "paragraphs": [
+        "Collecting online gifts solves only half of church stewardship. Treasurers still need donor-history records, end-of-year contribution summaries, restricted-fund balances, and monthly bank reconciliation workflows. Three published products in ChoirBellbird's verified catalog cover those jobs at dramatically different price points: Little Green Light (constituent/donor CRM), MoneyMinder (nonprofit and church treasurer fund accounting), and One Church Software Financial-only.",
+        "Little Green Light scales purely by constituent record count: it starts at $45/mo ($540/yr) for up to 2,500 constituent records, then steps upward through published tiers at $60, $75, $90, $105, $120, and $135/mo ($720 to $1,620/yr annualized) as records grow. Because this verified rate card lists the price rungs without individual record ceilings above 2,500, request the exact band cutoff sheet before importing inactive historical donors.",
+        "MoneyMinder is purpose-built for volunteer treasurers managing nonprofit and church fund books. It costs $299/yr ($24.92/mo equivalent) on annual billing or $25/mo monthly ($300/yr—annual prepay saves just $1/yr), plus an optional bank sync add-on at $99/yr, bringing the synced annual total to $398/yr. One Church Software lets buyers separate accounting from full church management via its Financial-only plan at $36/mo ($432/yr) or $345.60/yr billed annually ($28.80/mo eq., saving $86.40/yr)—and upgrading to full One Church Core costs $556.80/yr annually ($46.40/mo eq., only $211.20/yr more than Financial-only). Churches that want ChMS plus fund accounting in one single invoice can also benchmark ChurchTrac ($26.10/mo to $107.10/mo annual equivalent across 75 names to unlimited)."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Monthly Billing",
+          "Annualized Total",
+          "Billing Basis",
+          "What the Budget Buys"
+        ],
+        "rows": [
+          [
+            "MoneyMinder — Base",
+            "$25/mo ($300/yr)",
+            "$299/yr ($24.92/mo eq.)",
+            "Flat treasurer plan",
+            "Nonprofit & church fund accounting; saves $1/yr annual"
+          ],
+          [
+            "MoneyMinder — With Bank Sync",
+            "Annual add-on",
+            "$398/yr ($299 + $99)",
+            "Base + $99/yr add-on",
+            "Adds automatic bank transaction sync"
+          ],
+          [
+            "One Church — Financial-only",
+            "$36/mo ($432/yr)",
+            "$345.60/yr ($28.80/mo eq.)",
+            "Flat finance module",
+            "Accounting-only access; saves $86.40/yr vs monthly"
+          ],
+          [
+            "One Church — Core (upgrade ref.)",
+            "$58/mo ($696/yr)",
+            "$556.80/yr ($46.40/mo eq.)",
+            "Flat ChMS suite",
+            "Adds full ChMS; saves $139.20/yr annual"
+          ],
+          [
+            "Little Green Light — Entry",
+            "$45/mo",
+            "$540/yr (monthly×12)",
+            "Up to 2,500 records",
+            "Dedicated donor/constituent CRM (confirm processor add-ons)"
+          ],
+          [
+            "Little Green Light — Growth Rungs",
+            "$60 / $75 / $90 / $105 / $120 / $135/mo",
+            "$720 – $1,620/yr (monthly×12)",
+            "Record-count ladder",
+            "Verify exact record cutoffs above 2,500 before import"
+          ],
+          [
+            "ChurchTrac — All-in-One (ref.)",
+            "$29 – $119/mo",
+            "$313.20 – $1,285.20/yr (10% off)",
+            "75 names to unlimited",
+            "Bundles ChMS, fund accounting, giving, check-in, worship"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Putting Together a Complete Low-Cost Finance Stack",
+      "paragraphs": [
+        "Most churches under 250 members do not need a $7,200/yr campaign suite or separate fragmented billing tools. Stacking one verified giving processor/platform with one dedicated treasurer ledger covers core stewardship cleanly, while keeping fixed software commitments predictable. Larger congregations can add a dedicated donor CRM or negotiate ACH-focused payment processing once annual gift volume justifies the effort."
+      ],
+      "bullets": [
+        "Lean volunteer-treasurer stack (lowest fixed fee): Zeffy ($0/mo, zero platform/card fees deducted; donor-tip funded) or Givebutter Core ($0/mo, donor-tip funded) paired with MoneyMinder base ($299/yr) or synced ($398/yr). Total fixed software cost: $299–$398/yr, before testing donor comfort with tip prompts.",
+        "Traditional non-tip giving + fund accounting stack: Tithely Online Giving ($0/mo + 2.9%+$0.30 card, 1%+$0.30 ACH, 3.5%+$0.30 AMEX) paired with One Church Financial-only ($345.60/yr annually) — OR consolidate both administration and fund accounting in ChurchTrac (75 names $313.20/yr, 250 names $637.20/yr annual equivalent; confirm ChurchTrac's giving processing fees separately).",
+        "Development-focused nonprofit / larger church stack: Donorbox Pro ($1,800/yr + 1.75%–2% platform fee + separate processor fee, plus optional Live Kiosk $820/yr) or GivingFuel Growth/Pro ($708 or $3,588/yr + processor), paired with Little Green Light ($540–$1,620/yr by record count) if you track major donors and grants outside a standard ChMS.",
+        "Open-source CRM note: Clean-SPDX repositories such as ChurchCRM (MIT, 1,030 stars) and CiviCRM (AGPL-3.0, 801 stars) remove vendor SaaS fees for constituent tracking, but you still pay payment-processor fees and must maintain self-hosted backups, updates, and security controls internally."
+      ]
+    },
+    {
+      "heading": "8. Controls, Compliance Boundaries, and Treasurer Sign-Off Checklist",
+      "paragraphs": [
+        "Software pricing guides cannot replace nonprofit tax governance or payment-card security oversight. Nothing in this report constitutes IRS legal advice on tax-deductible giving receipts, donor-covered fee deductibility, PCI-DSS compliance sign-off, or state charitable-solicitation registration. Have a qualified CPA, tax attorney, or denominational finance officer review annual statement wording, designated-fund disclosures, and written cash-handling policies before going live.",
+        "Finally, review deposit reports on a fixed monthly cadence. Separating gross gift amount, platform/tip line items, processor fee deductions, refunds, and chargebacks inside your accounting ledger guarantees clean year-end donor receipts and prevents surprise deficits between bank deposits and fundraising dashboards."
+      ],
+      "bullets": [
+        "Audit deposit gross vs net: Confirm whether the platform deposits gross gifts and bills fees monthly, or deducts fees per transaction before settling to the church bank account.",
+        "Nudge recurring givers toward ACH: Because ACH on Tithely Giving is 1% + $0.30 versus 2.9% + $0.30 on cards, clearly displaying ACH as an option saves $190/mo ($2,280/yr) per $10,000/mo shifted (at $100 average gift).",
+        "Check tip prompt transparency with real members: On Zeffy or Givebutter Core, run a small staff-and-deacon test donation first so leadership knows the exact checkout text donors see.",
+        "Verify Donorbox & GivingFuel hidden layers: Request a written quote for the external payment processor connected to Donorbox or GivingFuel so platform fees and card fees are summed before board vote.",
+        "Confirm annual receipt export tests: Generate a sample annual giving statement PDF and CSV ledger export during the trial—do not wait until January."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Zeffy really 100% free with zero fees deducted from church donations?",
+      "a": "Yes, according to Zeffy's verified 2026 pricing page, it is $0/mo with zero platform fees and zero card fees deducted from the church's gift. Zeffy is funded by voluntary donor tips added at checkout. Boards should preview the checkout tip prompt with a few members first to ensure clear communication."
+    },
+    {
+      "q": "At what monthly giving volume does Donorbox Pro ($150/mo) beat Donorbox Standard ($0/mo)?",
+      "a": "Comparing only Donorbox's published platform fees (excluding separate external payment-processor charges), Pro's $150/mo + 1.75%–2% beats Standard's 2.95%–3.95% starting at $7,692.31/mo at the high end (3.95% vs 2.00%) and at $12,500/mo at the low end (2.95% vs 1.75%). At $20,000/mo, Pro saves $90–$240/mo ($1,080–$2,880/yr) on the platform layer."
+    },
+    {
+      "q": "How much does a $100 donation actually net on Tithely Giving?",
+      "a": "Using Tithely Giving's verified published rates (without donor-covered fee offsets), a $100 gift costs $3.20 on a standard card (2.9% + $0.30, netting $96.80), $1.30 on ACH bank transfer (1% + $0.30, netting $98.70), and $3.80 on AMEX (3.5% + $0.30, netting $96.20)."
+    },
+    {
+      "q": "What is the difference between Givebutter Core ($0/mo) and Givebutter Plus ($29/$79/$129)?",
+      "a": "Givebutter Core fundraising and CRM are $0/mo and funded through a donor-tip model. Organizations wanting expanded capabilities can upgrade to Givebutter Plus tiers billed annually at $29/mo ($348/yr), $79/mo ($948/yr), or $129/mo ($1,548/yr). Verify exact feature entitlements and checkout fee settings on Givebutter's pricing page before upgrading."
+    },
+    {
+      "q": "Does MoneyMinder include automatic bank sync in its $299/yr price?",
+      "a": "No. MoneyMinder's base nonprofit and church treasurer fund accounting plan is $299/yr ($24.92/mo equivalent) or $25/mo monthly ($300/yr). Automatic bank sync is a separate $99/yr add-on, bringing the combined annual cost to $398/yr."
+    },
+    {
+      "q": "Is One Church Software Financial-only cheaper than pairing it with ChMS?",
+      "a": "Yes on standalone cost: Financial-only is $36/mo ($432/yr) or $345.60/yr billed annually ($28.80/mo eq., saving $86.40/yr). However, upgrading to the full One Church Core ChMS costs $556.80/yr annually ($46.40/mo eq.)—only $211.20/yr more than Financial-only—which is often worth evaluating if you need people management and check-in anyway."
+    },
+    {
+      "q": "Why should churches verify GivingFuel Starter ($9/mo) and Little Green Light record tiers before importing?",
+      "a": "Both products price tightly around growth thresholds. GivingFuel Starter ($9/mo) carries a volume limit that can trigger jumps to Growth ($59/mo) or Pro ($299/mo), while Little Green Light starts at $45/mo for up to 2,500 constituent records and climbs through $60, $75, $90, $105, $120, and $135/mo. Confirming exact caps prevents mid-year invoice surprises."
+    }
+  ],
+  "sources": [
+    { "label": "ChoirBellbird Directory Catalog (2026-12-25 Snapshot)", "url": "https://choirbellbird.windseed.app" },
+    { "label": "Tithely Official Pricing", "url": "https://get.tithe.ly/pricing" },
+    { "label": "Donorbox Official Pricing", "url": "https://donorbox.org/plans/pricing" },
+    { "label": "Givebutter Official Pricing", "url": "https://givebutter.com/pricing" },
+    { "label": "Zeffy Official Pricing", "url": "https://www.zeffy.com/pricing" },
+    { "label": "GivingFuel Official Pricing", "url": "https://www.givingfuel.com/pricing" },
+    { "label": "CauseVox Official Pricing", "url": "https://www.causevox.com/pricing/" },
+    { "label": "Little Green Light Official Pricing", "url": "https://www.littlegreenlight.com/pricing/" },
+    { "label": "MoneyMinder Official Pricing", "url": "https://moneyminder.com/pricing/" },
+    { "label": "One Church Software Official Pricing", "url": "https://www.onechurchsoftware.com/pricing" },
+    { "label": "Breeze ChMS Official Pricing", "url": "https://www.breezechms.com/pricing" },
+    { "label": "ChurchTrac Official Pricing", "url": "https://www.churchtrac.com/pricing" },
+    { "label": "Planning Center Official Pricing", "url": "https://www.planningcenter.com/pricing" },
+    { "label": "Subsplash Official Pricing", "url": "https://www.subsplash.com/pricing" },
+    { "label": "ChurchCRM GitHub Repository", "url": "https://github.com/ChurchCRM/CRM" },
+    { "label": "CiviCRM GitHub Repository", "url": "https://github.com/civicrm/civicrm-core" }
+  ]
+}

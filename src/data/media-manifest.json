@@ -1,0 +1,980 @@
+{
+  "planning-center": {
+    "logo": "/media/items/logos/planning-center.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/planning-center.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "churchtrac": {
+    "logo": "/media/items/logos/churchtrac.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/churchtrac.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chmeetings": {
+    "logo": "/media/items/logos/chmeetings.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chmeetings.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "breeze": {
+    "logo": "/media/items/logos/breeze.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/breeze.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tithely": {
+    "logo": "/media/items/logos/tithely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tithely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "elvanto": {
+    "logo": "/media/items/logos/elvanto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/elvanto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "churchteams": {
+    "logo": "/media/items/logos/churchteams.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/churchteams.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pushpay": {
+    "logo": "/media/items/logos/pushpay.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pushpay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "realm-acs": {
+    "logo": "/media/items/logos/realm-acs.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/realm-acs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "subsplash": {
+    "logo": "/media/items/logos/subsplash.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/subsplash.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church360": {
+    "logo": "/media/items/logos/church360.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church360.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "powerchurch": {
+    "logo": "/media/items/logos/powerchurch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/powerchurch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "icon-cmo": {
+    "logo": "/media/items/logos/icon-cmo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/icon-cmo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "one-church": {
+    "logo": "/media/items/logos/one-church.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/one-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "churchdesk": {
+    "logo": "/media/items/logos/churchdesk.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/churchdesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "servant-keeper": {
+    "logo": "/media/items/logos/servant-keeper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/servant-keeper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "parishsoft": {
+    "logo": "/media/items/logos/parishsoft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/parishsoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "breeze-alt": {
+    "logo": "/media/items/logos/breeze-alt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/breeze-alt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nucleus-church": {
+    "logo": "/media/items/logos/nucleus-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nucleus-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-tools": {
+    "logo": "/media/items/logos/church-tools.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-tools.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "touchpoint": {
+    "logo": "/media/items/logos/touchpoint.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/touchpoint.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "people-vine": {
+    "logo": "/media/items/logos/people-vine.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/people-vine.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shulcloud": {
+    "logo": "/media/items/logos/shulcloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/shulcloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rock-hosted": {
+    "logo": "/media/items/logos/rock-hosted.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rock-hosted.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chabad-cms": {
+    "logo": "/media/items/logos/chabad-cms.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chabad-cms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "faithlife-equip": {
+    "logo": "/media/items/logos/faithlife-equip.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/faithlife-equip.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-manager": {
+    "logo": "/media/items/logos/church-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-co-op": {
+    "logo": "/media/items/logos/church-co-op.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-co-op.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grow-chms": {
+    "logo": "/media/items/logos/grow-chms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/grow-chms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pastor-line": {
+    "logo": "/media/items/logos/pastor-line.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pastor-line.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "donorbox": {
+    "logo": "/media/items/logos/donorbox.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/donorbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glorify-church": {
+    "logo": "/media/items/logos/glorify-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glorify-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "givelify": {
+    "logo": "/media/items/logos/givelify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/givelify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rightnow-media": {
+    "logo": "/media/items/logos/rightnow-media.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rightnow-media.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vanco": {
+    "logo": "/media/items/logos/vanco.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vanco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kindrid": {
+    "logo": "/media/items/logos/kindrid.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kindrid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "faith-teams": {
+    "logo": "/media/items/logos/faith-teams.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/faith-teams.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "anedot": {
+    "logo": "/media/items/logos/anedot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/anedot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zeffy": {
+    "logo": "/media/items/logos/zeffy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zeffy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tithe-giving": {
+    "logo": "/media/items/logos/tithe-giving.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tithe-giving.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "givebutter": {
+    "logo": "/media/items/logos/givebutter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/givebutter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "continue-to-give": {
+    "logo": "/media/items/logos/continue-to-give.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/continue-to-give.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "overflow-giving": {
+    "logo": "/media/items/logos/overflow-giving.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/overflow-giving.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "donately": {
+    "logo": "/media/items/logos/donately.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/donately.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "engiven": {
+    "logo": "/media/items/logos/engiven.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/engiven.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "little-green-light": {
+    "logo": "/media/items/logos/little-green-light.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/little-green-light.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "network-for-good": {
+    "logo": "/media/items/logos/network-for-good.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/network-for-good.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bloomerang": {
+    "logo": "/media/items/logos/bloomerang.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bloomerang.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-books-ch": {
+    "logo": "/media/items/logos/zoho-books-ch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zoho-books-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xero-church": {
+    "logo": "/media/items/logos/xero-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xero-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wave-church": {
+    "logo": "/media/items/logos/wave-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wave-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "money-minder": {
+    "logo": "/media/items/logos/money-minder.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/money-minder.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-church": {
+    "logo": "/media/items/logos/stripe-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-church": {
+    "logo": "/media/items/logos/square-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fundraise-up": {
+    "logo": "/media/items/logos/fundraise-up.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fundraise-up.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "givecloud": {
+    "logo": "/media/items/logos/givecloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/givecloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickbooks-church": {
+    "logo": "/media/items/logos/quickbooks-church.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quickbooks-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "charity-engine": {
+    "logo": "/media/items/logos/charity-engine.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/charity-engine.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "neon-one": {
+    "logo": "/media/items/logos/neon-one.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/neon-one.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gofundme-pro": {
+    "logo": "/media/items/logos/gofundme-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gofundme-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kindful": {
+    "logo": "/media/items/logos/kindful.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kindful.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "donorperfect": {
+    "logo": "/media/items/logos/donorperfect.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/donorperfect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propresenter": {
+    "logo": "/media/items/logos/propresenter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/propresenter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "worship-tools": {
+    "logo": "/media/items/logos/worship-tools.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/worship-tools.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "songselect": {
+    "logo": "/media/items/logos/songselect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/songselect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proclaim-faithlife": {
+    "logo": "/media/items/logos/proclaim-faithlife.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proclaim-faithlife.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "multitracks": {
+    "logo": "/media/items/logos/multitracks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/multitracks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "media-shout": {
+    "logo": "/media/items/logos/media-shout.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/media-shout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "worship-extreme": {
+    "logo": "/media/items/logos/worship-extreme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/worship-extreme.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "loop-community": {
+    "logo": "/media/items/logos/loop-community.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loop-community.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "songshow-plus": {
+    "logo": "/media/items/logos/songshow-plus.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/songshow-plus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "worship-ready": {
+    "logo": "/media/items/logos/worship-ready.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/worship-ready.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sunday-sounds": {
+    "logo": "/media/items/logos/sunday-sounds.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sunday-sounds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boxcast": {
+    "logo": "/media/items/logos/boxcast.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boxcast.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "worship-artistry": {
+    "logo": "/media/items/logos/worship-artistry.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/worship-artistry.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "praise-charts": {
+    "logo": "/media/items/logos/praise-charts.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/praise-charts.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resi-io": {
+    "logo": "/media/items/logos/resi-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resi-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vimeo-church": {
+    "logo": "/media/items/logos/vimeo-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vimeo-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "restream-church": {
+    "logo": "/media/items/logos/restream-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/restream-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "streamyard-ch": {
+    "logo": "/media/items/logos/streamyard-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/streamyard-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sermon-audio": {
+    "logo": "/media/items/logos/sermon-audio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sermon-audio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dacast-ch": {
+    "logo": "/media/items/logos/dacast-ch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dacast-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "castr-ch": {
+    "logo": "/media/items/logos/castr-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/castr-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vmix-ch": {
+    "logo": "/media/items/logos/vmix-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vmix-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-streaming": {
+    "logo": "/media/items/logos/church-streaming.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-streaming.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ecamm-ch": {
+    "logo": "/media/items/logos/ecamm-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ecamm-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shift-worship": {
+    "logo": "/media/items/logos/shift-worship.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shift-worship.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "switcher-studio": {
+    "logo": "/media/items/logos/switcher-studio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/switcher-studio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-media-drop": {
+    "logo": "/media/items/logos/church-media-drop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-media-drop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ministry-designs": {
+    "logo": "/media/items/logos/ministry-designs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ministry-designs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "finalweb": {
+    "logo": "/media/items/logos/finalweb.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/finalweb.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "squarespace-ch": {
+    "logo": "/media/items/logos/squarespace-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/squarespace-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opusclip-ch": {
+    "logo": "/media/items/logos/opusclip-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opusclip-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "webflow-ch": {
+    "logo": "/media/items/logos/webflow-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/webflow-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "descript-ch": {
+    "logo": "/media/items/logos/descript-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/descript-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pulpit-ai": {
+    "logo": "/media/items/logos/pulpit-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pulpit-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flocknote": {
+    "logo": "/media/items/logos/flocknote.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flocknote.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clearstream": {
+    "logo": "/media/items/logos/clearstream.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clearstream.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slicktext-ch": {
+    "logo": "/media/items/logos/slicktext-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slicktext-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "text-in-church": {
+    "logo": "/media/items/logos/text-in-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/text-in-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simpletexting-ch": {
+    "logo": "/media/items/logos/simpletexting-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simpletexting-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dial-my-calls": {
+    "logo": "/media/items/logos/dial-my-calls.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dial-my-calls.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "check-r-ch": {
+    "logo": "/media/items/logos/check-r-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/check-r-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brevo-ch": {
+    "logo": "/media/items/logos/brevo-ch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brevo-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kidcheck": {
+    "logo": "/media/items/logos/kidcheck.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kidcheck.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signup-genius": {
+    "logo": "/media/items/logos/signup-genius.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signup-genius.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailchimp-ch": {
+    "logo": "/media/items/logos/mailchimp-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailchimp-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "volunteer-local": {
+    "logo": "/media/items/logos/volunteer-local.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/volunteer-local.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "better-impact": {
+    "logo": "/media/items/logos/better-impact.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/better-impact.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "track-it-forward": {
+    "logo": "/media/items/logos/track-it-forward.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/track-it-forward.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "galaxy-digital": {
+    "logo": "/media/items/logos/galaxy-digital.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/galaxy-digital.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bloomerang-vol": {
+    "logo": "/media/items/logos/bloomerang-vol.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bloomerang-vol.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy-vol": {
+    "logo": "/media/items/logos/deputy-vol.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/deputy-vol.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-church": {
+    "logo": "/media/items/logos/cal-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brushfire": {
+    "logo": "/media/items/logos/brushfire.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brushfire.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "luma-ch": {
+    "logo": "/media/items/logos/luma-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/luma-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "eventbrite-ch": {
+    "logo": "/media/items/logos/eventbrite-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eventbrite-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "calendly-church": {
+    "logo": "/media/items/logos/calendly-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "regfox": {
+    "logo": "/media/items/logos/regfox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/regfox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ticketspice": {
+    "logo": "/media/items/logos/ticketspice.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ticketspice.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoom-church": {
+    "logo": "/media/items/logos/zoom-church.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoom-church.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "discord-ch": {
+    "logo": "/media/items/logos/discord-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/discord-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "whatsapp-biz-ch": {
+    "logo": "/media/items/logos/whatsapp-biz-ch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/whatsapp-biz-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "e-space": {
+    "logo": "/media/items/logos/e-space.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/e-space.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slack-ch": {
+    "logo": "/media/items/logos/slack-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slack-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "obs-studio-oss": {
+    "logo": "/media/items/logos/obs-studio-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/obs-studio-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "skedda-ch": {
+    "logo": "/media/items/logos/skedda-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/skedda-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "owncast-oss": {
+    "logo": "/media/items/logos/owncast-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/owncast-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plunk-oss": {
+    "logo": "/media/items/logos/plunk-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plunk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments-oss": {
+    "logo": "/media/items/logos/easyappointments-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "churchcrm-oss": {
+    "logo": "/media/items/logos/churchcrm-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/churchcrm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chordsheetjs-oss": {
+    "logo": "/media/items/logos/chordsheetjs-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/chordsheetjs-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "freeshow-oss": {
+    "logo": "/media/items/logos/freeshow-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freeshow-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "local-chms-oss": {
+    "logo": "/media/items/logos/local-chms-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/local-chms-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "b1admin-oss": {
+    "logo": "/media/items/logos/b1admin-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/b1admin-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "civicrm-oss": {
+    "logo": "/media/items/logos/civicrm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/civicrm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ecclesiacrm-oss": {
+    "logo": "/media/items/logos/ecclesiacrm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ecclesiacrm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "b1app-oss": {
+    "logo": "/media/items/logos/b1app-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/b1app-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-app-live": {
+    "logo": "/media/items/logos/church-app-live.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-app-live.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ministry-platform": {
+    "logo": "/media/items/logos/ministry-platform.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ministry-platform.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "give-wp": {
+    "logo": "/media/items/logos/give-wp.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/give-wp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fellowship-one-go": {
+    "logo": "/media/items/logos/fellowship-one-go.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fellowship-one-go.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-fuel": {
+    "logo": "/media/items/logos/church-fuel.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/church-fuel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sermon-studio": {
+    "logo": "/media/items/logos/sermon-studio.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sermon-studio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ministry-pass": {
+    "logo": "/media/items/logos/ministry-pass.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ministry-pass.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mediafusion": {
+    "logo": "/media/items/logos/mediafusion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mediafusion.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "transistor-ch": {
+    "logo": "/media/items/logos/transistor-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/transistor-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pro-content": {
+    "logo": "/media/items/logos/pro-content.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pro-content.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "church-podcast": {
+    "logo": "/media/items/logos/church-podcast.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/church-podcast.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "music-stand": {
+    "logo": "/media/items/logos/music-stand.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/music-stand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "giving-fuel": {
+    "logo": "/media/items/logos/giving-fuel.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/giving-fuel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "captivate-ch": {
+    "logo": "/media/items/logos/captivate-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/captivate-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qgivet": {
+    "logo": "/media/items/logos/qgivet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qgivet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "riverside-ch": {
+    "logo": "/media/items/logos/riverside-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/riverside-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "streamlabs-ch": {
+    "logo": "/media/items/logos/streamlabs-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/streamlabs-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "causevox": {
+    "logo": "/media/items/logos/causevox.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/causevox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beacon-crm": {
+    "logo": "/media/items/logos/beacon-crm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beacon-crm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "raisely": {
+    "logo": "/media/items/logos/raisely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/raisely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "funraise": {
+    "logo": "/media/items/logos/funraise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/funraise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "donorbox-live": {
+    "logo": "/media/items/logos/donorbox-live.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/donorbox-live.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "notion-ch": {
+    "logo": "/media/items/logos/notion-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/notion-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "typeform-ch": {
+    "logo": "/media/items/logos/typeform-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/typeform-ch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jotform-ch": {
+    "logo": "/media/items/logos/jotform-ch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jotform-ch.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

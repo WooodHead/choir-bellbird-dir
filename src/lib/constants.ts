@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "choir-bellbird-dir";
+export const BRAND_NAME = "ChoirBellbird";
+export const BRAND_MONOGRAM = "CB";
+export const PROD_HOST = "choirbellbird.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_ATTENDANCE = 200;
+export const DEFAULT_CAMPUSES = 1;

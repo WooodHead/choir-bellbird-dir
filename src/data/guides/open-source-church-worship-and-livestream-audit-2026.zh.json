@@ -1,0 +1,162 @@
+{
+  "slug": "open-source-church-worship-and-livestream-audit-2026",
+  "title": "2026 年开源教会敬拜、直播与会友管理项目审核报告",
+  "subtitle": "对 17 个 GitHub 候选仓库的许可证、维护活跃度与剔除原因核查：含 12 个入选的清晰 SPDX 许可证活跃项目（合计 107,779 星）、1 个因缺本地配图未收录的合规项目，以及 4 个因许可证或归档被剔除的项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为软件定价信息参考，不构成美国国税局或免税捐赠收据法律意见、儿童安全背景审查合规认证、CCLI 或音乐版权许可建议，也不构成 PCI-DSS 支付合规签发意见。",
+  "sections": [
+    {
+      "heading": "为什么 ChoirBellbird 要严格核查 SPDX 许可证与归档状态",
+      "paragraphs": [
+        "免费的 GitHub 开源仓库既可能帮教会省下每年数千美元的商业软件账单，也可能因为代码早已停止维护、或者再分发权限不清楚，让教会卡在无人敢升级的尴尬处境。因此，在 ChoirBellbird 的 163 款已收录软件目录中，每一个开源教会工具在正式上架前都必须通过三项硬性核查：具备明确的标准 SPDX 许可证标识、通过 GitHub 接口确认未被官方归档且持续活跃，以及具备一一对应的本地图标与预览图。",
+        "这份 2026 年审核报告完整记录了 17 个候选开源项目的筛选结果，范围覆盖敬拜投影、现场直播推流、邮件通知、预约日程、和弦谱解析与会友管理。最终有 12 个仓库通过全部检查并保留在目录的开源类别中，合计恰好 107,779 颗 GitHub 星。另有 1 个具备清晰许可证且活跃维护的仓库（quelea-projection/Quelea，GPL-3.0，216 星），仅因目录打包时缺少匹配的本地图标与预览图而未收录进目录。此外，还有 4 个知名度不低的开源项目（合计 7,100 星）因许可证无法自动判定或已官方归档而被剔除。",
+        "把被剔除的项目和原因同样写清楚，对教会技术志愿者非常重要。Bitfocus Companion、pretix、Rock RMS 和 OneBody 在教会论坛里依然经常被提起。列出它们未入选的具体依据，可以帮助教会明白「自定义或缺失标准许可证标签」「已官方归档停止更新」和「具备清晰标准 SPDX 许可证的活跃项目」三者之间有什么实质区别。"
+      ],
+      "bullets": [
+        "已收录的清晰 SPDX 活跃仓库：共 12 个项目，合计精确为 107,779 颗 GitHub 星。",
+        "因缺本地配图跳过的合规活跃仓库：1 个项目（quelea-projection/Quelea，216 星，GPL-3.0），许可证与活跃状态均通过检查。",
+        "因许可证或归档原因剔除的仓库：共 4 个项目，合计 7,100 颗 GitHub 星（其中 2 个 NOASSERTION、1 个 NONE、1 个已归档 AGPL-3.0）。",
+        "本次完整核查候选总数：17 个仓库，合计 115,095 颗 GitHub 星，全部数据直接取自 GitHub 接口快照。"
+      ]
+    },
+    {
+      "heading": "全部 12 个入选的清晰 SPDX 活跃开源仓库明细",
+      "paragraphs": [
+        "观察这 12 个入选仓库的星数分布，可以看到星数主要集中在教会与学校、公益机构和独立主播共同使用的通用音视频与沟通软件上。仅 OBS Studio 一个项目就占了 81,676 星（占入选总星数的 75.8%），紧随其后的是自建直播平台 Owncast（11,780 星，占 10.9%）和邮件通知工具 Plunk（5,689 星，占 5.3%）。再加上预约排班系统 Easy!Appointments（4,566 星），这四款通用工具分别承担了多机位采集推流、自建直播、事务与群发邮件以及牧养与房间预约任务，而且不收按校区或按人头订阅费。",
+        "其余八个仓库则直接服务于教会专属业务。FreeShow（1,451 星）负责主日歌词与幻灯片投影；ChurchCRM（1,030 星）和 EcclesiaCRM（65 星）面向会友与家庭记录管理；CiviCRM（801 星）适合规模更大的非营利机构与捐赠者记录；ChordSheetJS（450 星）供开发者解析和弦谱文本；ChurchApps 团队贡献了管理后台 B1Admin（177 星）以及会友端应用 B1App（32 星）；Local Church Management（62 星）则面向轻量级堂会管理需求。",
+        "选型时务必留意表中列出的最近代码推送日期。12 个入选项目中，有 11 个在 2026-12-21 至 2026-12-25 这短短五天内都有代码更新，维护活跃度非常高。唯一的例外是 eruditewbt/local_church_management（62 星，MIT），其最近推送日期停在 2025-12-24，正好比其他十一个项目早了整整一年。虽然它目前没有归档、许可证也是清晰的 MIT，但在把真实会友名单导入其中之前，务必先检查它未关闭的问题清单、安全补丁以及运行环境版本兼容性。"
+      ],
+      "table": {
+        "headers": ["仓库路径", "项目名称", "SPDX 许可证", "GitHub 星数", "最近推送日期", "教会主要用途"],
+        "rows": [
+          ["obsproject/obs-studio", "OBS Studio", "GPL-2.0", "81,676", "2026-12-24", "现场画面切换与直播推流"],
+          ["owncast/owncast", "Owncast", "MIT", "11,780", "2026-12-23", "自建网络直播与聊天室"],
+          ["useplunk/plunk", "Plunk", "AGPL-3.0", "5,689", "2026-12-25", "自建通知与群发邮件"],
+          ["alextselegidis/easyappointments", "Easy!Appointments", "GPL-3.0", "4,566", "2026-12-21", "牧者约谈与房间预约"],
+          ["ChurchApps/FreeShow", "FreeShow", "GPL-3.0", "1,451", "2026-12-23", "敬拜歌词与大屏投影"],
+          ["ChurchCRM/CRM", "ChurchCRM", "MIT", "1,030", "2026-12-25", "自建会友与家庭管理"],
+          ["civicrm/civicrm-core", "CiviCRM", "AGPL-3.0", "801", "2026-12-25", "非营利客户与捐赠记录"],
+          ["martijnversluis/ChordSheetJS", "ChordSheetJS", "GPL-2.0", "450", "2026-12-25", "和弦谱格式解析开发库"],
+          ["ChurchApps/B1Admin", "B1Admin", "MIT", "177", "2026-12-25", "教会后台管理端"],
+          ["phili67/ecclesiacrm", "EcclesiaCRM", "MIT", "65", "2026-12-24", "会友管理系统衍生版本"],
+          ["eruditewbt/local_church_management", "Local Church Management", "MIT", "62", "2025-12-24", "轻量级地方教会管理"],
+          ["ChurchApps/B1App", "B1App", "MIT", "32", "2026-12-25", "会友侧移动端与网页应用"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分类解读：MIT、GPL 与 AGPL 的义务边界",
+      "paragraphs": [
+        "开源免费并不等于没有任何许可限制。我们收录的这 12 个仓库分别采用了四类清晰的 SPDX 许可证，一旦教会打算修改源码、替兄弟教会代管修改版网站，或者把开发库放进自研工具，就必须遵守对应规则。还需要重复说明一次：软件开源许可证只管源代码本身，绝不代表教会获得了免费投影或直播受版权保护歌词与音乐的权利。",
+        "有 6 个入选仓库采用宽松的 MIT 许可证，合计 13,146 星，包括 Owncast、ChurchCRM、B1Admin、EcclesiaCRM、Local Church Management 和 B1App。MIT 允许教会、宗派或外部开发者修改代码、自行部署或用于内部对接，只要保留原始版权声明和许可文本即可，几乎不会对二次定制造成负担。",
+        "有 4 个仓库采用强制分享修改源码的桌面与分发类许可证：GPL-2.0 覆盖了 OBS Studio（81,676 星）和 ChordSheetJS（450 星），合计 82,126 星；GPL-3.0 覆盖了 Easy!Appointments（4,566 星）和 FreeShow（1,451 星），合计 6,017 星。如果普通堂会只是在音控台电脑上原样安装使用 OBS Studio 或 FreeShow，基本不会碰到复杂的分发义务；但如果开发者修改了 FreeShow 或 ChordSheetJS 并把成品程序分发给其他教会，就必须按同一许可证公开修改后的源代码。",
+        "另有 2 个仓库采用网络约束更严格的 AGPL-3.0 许可证，合计 6,490 星：分别是 Plunk（5,689 星）和 CiviCRM（801 星）。AGPL-3.0 补上了早期 GPL 在网页托管场景下的缺口。如果教会或技术团队修改了 Plunk 或 CiviCRM 的源码，并通过网络让外部会友或其他堂会访问这个修改版服务，就必须向这些网络用户提供对应的修改后源代码。原样部署给本堂会自用通常没有问题，但在为多间姐妹教会提供定制托管之前，务必先咨询熟悉软件许可的法律顾问。"
+      ],
+      "table": {
+        "headers": ["SPDX 许可证", "入选仓库数", "合计星数", "占 107,779 星比例", "包含项目"],
+        "rows": [
+          ["GPL-2.0", "2", "82,126", "76.2%", "OBS Studio（81,676）、ChordSheetJS（450）"],
+          ["MIT", "6", "13,146", "12.2%", "Owncast、ChurchCRM、B1Admin、EcclesiaCRM、Local Church Management、B1App"],
+          ["AGPL-3.0", "2", "6,490", "6.0%", "Plunk（5,689）、CiviCRM（801）"],
+          ["GPL-3.0", "2", "6,017", "5.6%", "Easy!Appointments（4,566）、FreeShow（1,451）"]
+        ]
+      }
+    },
+    {
+      "heading": "因缺配图跳过与因许可证或归档被剔除的项目说明",
+      "paragraphs": [
+        "在全部 17 个审核候选仓库里，有 5 个没有进入 ChoirBellbird 的正式在线目录。为了避免误伤优质开源软件，我们把这 5 个项目严格分为两类：第一类是已经通过许可证与活跃度检查、只是暂时缺少目录本地素材而未上架；第二类则是因为许可证标识不标准或仓库已官方归档而被明确剔除。",
+        "第一类仅有 1 个仓库，即敬拜投影软件 quelea-projection/Quelea（GPL-3.0，216 星，最近推送 2026-12-24，archived=false）。它在法律许可与维护状态上完全合格，之所以没有出现在目录页面，纯粹是因为打包审核时缺少一一对应的本地图标和预览图。如果教会在评估 FreeShow（1,451 星，GPL-3.0）的同时也想多看一个开源投影备选，完全可以直接查阅 Quelea 的官方公开仓库，不必把缺配图误读为项目质量或版权存在问题。",
+        "第二类包含 4 个仓库，合计 7,100 星。GitHub 接口对 pretix/pretix（2,602 星，最近推送 2026-12-23，未归档）和 bitfocus/companion（2,405 星，最近推送 2026-12-24，未归档）都返回了 NOASSERTION。NOASSERTION 不一定说明项目是闭源的，它通常代表仓库使用了自定义、双重或混合许可条款，自动化工具无法将其归入单一标准 SPDX 标签，需要人工逐字阅读许可文件。同理，SparkDevNetwork/Rock（708 星，最近推送 2026-12-25，未归档）在 GitHub 许可证接口里返回了 NONE，说明自动审核未能读取到机器可识别的标准 SPDX 许可文件。",
+        "最后一个被剔除的项目是 seven1m/onebody（1,385 星，AGPL-3.0）。虽然它的许可证非常标准，但官方已经把仓库标记为 archived=true，最后一次代码推送停留在 2021-01-29。把一个停止维护近六年的网络应用程序部署在公网上，用来存放教会成员姓名、电话和家庭地址，会面临旧依赖库漏洞长期无人修复的安全隐患，因此无论星数多高，ChoirBellbird 都会自动剔除所有已归档仓库。"
+      ],
+      "table": {
+        "headers": ["仓库路径", "GitHub 许可证结果", "星数", "是否归档", "最近推送日期", "未入选分类与具体原因"],
+        "rows": [
+          ["quelea-projection/Quelea", "GPL-3.0", "216", "否", "2026-12-24", "缺配图跳过：合规且活跃，仅缺匹配本地图标与预览图"],
+          ["pretix/pretix", "NOASSERTION", "2,602", "否", "2026-12-23", "许可证剔除：非单一标准 SPDX，返回 NOASSERTION"],
+          ["bitfocus/companion", "NOASSERTION", "2,405", "否", "2026-12-24", "许可证剔除：非单一标准 SPDX，返回 NOASSERTION"],
+          ["seven1m/onebody", "AGPL-3.0", "1,385", "是", "2021-01-29", "归档剔除：自 2021 年起已官方归档停止更新"],
+          ["SparkDevNetwork/Rock", "NONE", "708", "否", "2026-12-25", "许可证剔除：GitHub 接口返回 NONE"]
+        ]
+      }
+    },
+    {
+      "heading": "开源方案与 2026 年已核实商业美元报价对比",
+      "paragraphs": [
+        "讨论免费开源软件省下多少钱时，必须同时摊开教会内部需要接手的维护工作。把这 12 个入选仓库与 ChoirBellbird 已核实的商业美元报价表放在一起看，教会管理层就能一眼判断：哪些订阅费确实可以省下来，哪些工作其实只是从供应商账单转移到了同工的周末时间表里。",
+        "在敬拜大屏投影方面，FreeShow（GPL-3.0，$0 软件费）直接对标 Proclaim（标准版 $269.99/年，Pro 版 $399.99/年）。如果堂会有熟悉电脑操作的影音志愿者，完全可以省下全年授权费。在直播推流方面，OBS Studio（GPL-2.0，$0）配合 Owncast（MIT，$0）可以替代 BoxCast Essential（年付 $109/月、月付 $119/月）、StreamYard Core（年付 $14/月、月付 $18/月）或 Castr Starter（$199.99/年）的软件费，但自建 Owncast 需要自己负责云服务器租赁、上行带宽、安全证书续期、监控告警和转码性能。",
+        "在通知沟通与预约管理方面，Plunk（AGPL-3.0，$0）可以替代 Brevo Starter（月付 $9/月、年付 $97/年）或 Standard（月付 $18/月、年付 $194/年）等邮件工具，但发信到达率仍需要自己配置外部 SMTP 中继服务、域名验证记录和退信处理。Easy!Appointments（GPL-3.0，$0）适合处理基础牧者约谈与教室预约，不必一上来就订购 Skedda（按校区 $99–$349/月）。会友管理系统方面，ChurchCRM、EcclesiaCRM、CiviCRM 以及 ChurchApps 组合（B1Admin、B1App）则对应商业报价里的 Breeze（固定 $72/月）、ChurchTrac（按档 $29–$119/月）、ChMeetings（50 人以内 $0 免费，最高不限人数 $60/月）以及 One Church Software（月付 $58/月、年付 $556.80/年）。",
+        "请牢记一条朴素原则：软件许可费为 $0，绝不等于总拥有成本为 $0。所有需要联网运行的自建系统都要有人做加密备份、安全更新和故障恢复。如果整间教会只有一位热心同工懂 Linux 服务器，一旦这个家庭搬迁离去，每年花 $199.99 买 Castr Starter 或花 $269.99 买 Proclaim，往往比无人维护的自建服务器安全得多。"
+      ],
+      "table": {
+        "headers": ["教会业务环节", "清晰 SPDX 开源备选", "已核实商业报价参考（美元）", "自建后需自行承担的工作"],
+        "rows": [
+          ["敬拜大屏投影", "FreeShow（GPL-3.0，1,451 星）", "Proclaim $269.99/年（Pro $399.99/年）", "志愿者培训、歌谱导入、独立音乐版权许可"],
+          ["直播采集与播发", "OBS Studio（GPL-2.0）+ Owncast（MIT）", "BoxCast 年付 $109/月；StreamYard $14/月；Castr $199.99/年", "服务器与带宽费用、编码电脑、主日断线备选"],
+          ["邮件与通知", "Plunk（AGPL-3.0，5,689 星）", "Brevo 免费 / Starter $97/年；Text In Church CORE $350/年", "域名记录配置、退信处理、中继发信费用与合规"],
+          ["预约与排期", "Easy!Appointments（GPL-3.0，4,566 星）", "Skedda 按校区 $99–$349/月", "网页托管、版本升级、日历同步与防冲突规则"],
+          ["会友记录管理", "ChurchCRM、CiviCRM、B1Admin、B1App、EcclesiaCRM", "Breeze $72/月；ChurchTrac $29–$119/月；ChMeetings $0–$60/月", "异地加密备份、安全补丁更新与权限管理"]
+        ]
+      }
+    },
+    {
+      "heading": "给教会志愿者技术团队的分步采用建议",
+      "paragraphs": [
+        "大多数健康运转的堂会都会采用「商业与开源混合搭配」的做法，而不是非此即彼。最稳妥的起点是先启用只在本地电脑运行的桌面开源工具，例如用 OBS Studio 采集画面、用 FreeShow 播放歌词。这类工具不需要把服务器暴露到公网上，即使主日遇到暴风雨断网，音控台里的本地幻灯片照样能够正常播放。",
+        "如果打算把 Owncast、Plunk、Easy!Appointments、ChurchCRM、B1Admin 或 CiviCRM 这类网页服务正式投入日常使用，务必先写好一份「双人交接文档」。这份文档至少要记录域名注册商登录权限、异地备份存放位置、定期恢复演练时间，以及外部发信账号归属。在确认至少有两位同工都能完成恢复操作之前，不要贸然停掉原有的付费会友系统或直播合同。",
+        "最后，建议每年十二月制定下一年预算之前，对正在使用的每个开源仓库做一次例行检查：看看最近代码提交日期、公开安全通告和许可证标签有没有变化。Local Church Management 停在 2025-12-24 以及 OneBody 自 2021 年起归档这两个真实案例，都在提醒教会负责人：持续维护的活跃度，决定了免费软件究竟是省钱帮手，还是未来的维修包袱。"
+      ],
+      "bullets": [
+        "第一阶段（低风险纯桌面）：先在音控台电脑部署 OBS Studio 与 FreeShow，不增加任何公网服务器维护面。",
+        "第二阶段（中风险辅助网页工具）：至少有两位同工共用服务器权限后，再试运行 Easy!Appointments 或 Owncast。",
+        "第三阶段（高责任成员数据与邮件）：只有配齐自动加密备份和故障恢复步骤后，才建议自建 ChurchCRM、CiviCRM、EcclesiaCRM、B1Admin/B1App 或 Plunk。",
+        "如需启用被剔除项目：针对 pretix、Bitfocus Companion 和 Rock RMS，应先请懂法务的专业人士人工审阅仓库内完整的 LICENSE 文件。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么这份审核统计的是 12 个入选仓库和 107,779 星，没有把 Quelea 算进去？",
+      "a": "Quelea（quelea-projection/Quelea，GPL-3.0，216 星，最近推送 2026-12-24）已经通过了清晰 SPDX 许可证与活跃维护检查。它未进入 ChoirBellbird 在线目录，仅仅是因为打包时缺少匹配的本地图标与预览图，因此正式目录保留的 12 个入选仓库合计恰好为 107,779 星。"
+    },
+    {
+      "q": "返回 NOASSERTION 或 NONE，是不是说明 pretix、Bitfocus Companion 或 Rock RMS 不安全？",
+      "a": "不是。GitHub 自动接口在遇到自定义、双重或混合许可文本时会返回 NOASSERTION，在未能检测到机器可识别的标准许可文件时会返回 NONE。教会若有意使用这些工具，只需直接打开各仓库官方的 LICENSE 文件并做人工核查，而不必把自动标签当作安全否决。"
+    },
+    {
+      "q": "教会修改 Plunk 或 CiviCRM 后，可以搭起来给其他姐妹教会使用吗？",
+      "a": "Plunk（5,689 星）和 CiviCRM（801 星）均使用 AGPL-3.0 许可证。根据 AGPL-3.0 的要求，如果你修改了源代码并通过网络让外部用户使用这个修改版系统，就必须向这些用户提供对应的修改后源码。对外为多间堂会提供定制托管之前，请先咨询法律顾问。"
+    },
+    {
+      "q": "12 个入选仓库里，哪一个最近的代码更新日期最早？",
+      "a": "eruditewbt/local_church_management（MIT，62 星，未归档）的最近推送日期是 2025-12-24，正好比其余 11 个仓库（推送日期均在 2026-12-21 至 2026-12-25 之间）早了一整年。将其用于正式会友数据前，应先核实维护状况与依赖环境兼容性。"
+    },
+    {
+      "q": "使用 FreeShow 或 OBS Studio，还需要单独处理音乐和歌词版权吗？",
+      "a": "需要。GPL-2.0、GPL-3.0、MIT 和 AGPL-3.0 都只适用于程序代码本身。教会无论是现场投影歌词、分发和弦谱，还是把敬拜歌曲录制成视频或进行网络直播，都必须另行核实并取得相应的音乐版权许可。"
+    },
+    {
+      "q": "什么情况下教会应该直接付钱买商业软件，而不是自建开源工具？",
+      "a": "如果教会找不到至少两位稳定且懂服务器维护的同工来负责备份、安全更新和主日故障排查，直接选购报价清楚的商业软件——例如 Proclaim（$269.99/年）、Castr Starter（$199.99/年）或 Breeze（$72/月）——通常比承担一次没有备份的服务器宕机或人员交接断档更划算。"
+    }
+  ],
+  "sources": [
+    { "label": "OBS Studio 仓库（GPL-2.0）", "url": "https://github.com/obsproject/obs-studio" },
+    { "label": "Owncast 仓库（MIT）", "url": "https://github.com/owncast/owncast" },
+    { "label": "Plunk 仓库（AGPL-3.0）", "url": "https://github.com/useplunk/plunk" },
+    { "label": "Easy!Appointments 仓库（GPL-3.0）", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "FreeShow 仓库（GPL-3.0）", "url": "https://github.com/ChurchApps/FreeShow" },
+    { "label": "ChurchCRM 仓库（MIT）", "url": "https://github.com/ChurchCRM/CRM" },
+    { "label": "CiviCRM Core 仓库（AGPL-3.0）", "url": "https://github.com/civicrm/civicrm-core" },
+    { "label": "ChordSheetJS 仓库（GPL-2.0）", "url": "https://github.com/martijnversluis/ChordSheetJS" },
+    { "label": "B1Admin 仓库（MIT）", "url": "https://github.com/ChurchApps/B1Admin" },
+    { "label": "EcclesiaCRM 仓库（MIT）", "url": "https://github.com/phili67/ecclesiacrm" },
+    { "label": "Local Church Management 仓库（MIT）", "url": "https://github.com/eruditewbt/local_church_management" },
+    { "label": "B1App 仓库（MIT）", "url": "https://github.com/ChurchApps/B1App" },
+    { "label": "Proclaim 定价参考", "url": "https://proclaim.logos.com/pricing" },
+    { "label": "BoxCast 定价参考", "url": "https://www.boxcast.com/pricing" },
+    { "label": "Skedda 定价参考", "url": "https://www.skedda.com/pricing" },
+    { "label": "Breeze ChMS 定价参考", "url": "https://www.breezechms.com/pricing" }
+  ]
+}

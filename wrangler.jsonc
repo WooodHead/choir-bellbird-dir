@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "choir-bellbird-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "choir-bellbird-dir-dev",
+      "routes": [
+        {
+          "pattern": "choirbellbird-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "271fef801b3ee5be22dbc1ca5183794c"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "choir-bellbird-dir-db-dev",
+          "database_id": "8754bab0-052c-4b5e-84f7-47c34332f96e"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "choir-bellbird-dir",
+      "routes": [
+        {
+          "pattern": "choirbellbird.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "43 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "271fef801b3ee5be22dbc1ca5183794c"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "choir-bellbird-dir-db",
+          "database_id": "9bce72f0-ea09-4d85-aea7-6f0cdd9ab65f"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

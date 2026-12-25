@@ -1,0 +1,162 @@
+{
+  "slug": "open-source-church-worship-and-livestream-audit-2026",
+  "title": "2026 Open-Source Church Worship, Livestream & ChMS Repository Audit",
+  "subtitle": "License, maintenance, and exclusion audit of 17 GitHub repositories — covering 12 surviving clean-SPDX projects (107,779 stars), 1 media-skipped repo, and 4 license or archive exclusions.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not IRS or tax-deductible receipt legal advice, child-safety background-check compliance certification, CCLI or music copyright licensing advice, or PCI-DSS payment compliance sign-off.",
+  "sections": [
+    {
+      "heading": "Why ChoirBellbird Runs Strict SPDX and Archive Audits",
+      "paragraphs": [
+        "Free GitHub repositories can erase thousands of dollars in annual church SaaS bills—or leave a congregation stranded on abandoned code with unclear redistribution rights. Before ChoirBellbird lists any open-source ministry repository inside its 163-platform catalog, every candidate must pass three objective checks: an unambiguous SPDX license identifier, active non-archived repository status verified directly via GitHub API, and 1:1 matched local logo and preview assets.",
+        "This 2026 audit documents the full screening outcome across 17 candidate open-source projects relevant to worship projection, live streaming, email messaging, appointment booking, chord charts, and church management. Twelve repositories passed every check and survived into the directory's oss-ministry category, representing exactly 107,779 combined GitHub stars. One additional clean-SPDX repository (quelea-projection/Quelea, GPL-3.0, 216 stars) passed both legal license and activity screening yet was excluded from the catalog directory solely because its matched local logo and preview media were missing. Four further well-known repositories (7,100 combined stars) were excluded on license ambiguity or archival status.",
+        "Transparency about exclusions matters as much as praising survivors. Several widely recommended church tech projects—such as Bitfocus Companion, pretix, Rock RMS, and OneBody—still appear frequently on church forums. Listing why they were filtered out helps volunteer IT teams understand the difference between a repository with a missing or custom license header, an archived codebase, and a clean-SPDX actively maintained tool."
+      ],
+      "bullets": [
+        "Surviving clean-SPDX active repos in catalog: 12 projects totaling exactly 107,779 GitHub stars.",
+        "Media-skipped clean-SPDX active repo: 1 project (quelea-projection/Quelea, 216 stars, GPL-3.0) omitted solely due to missing matched local preview/logo.",
+        "License or archive excluded repos: 4 projects totaling 7,100 GitHub stars (2 NOASSERTION, 1 NONE, 1 archived AGPL-3.0).",
+        "Total audited candidate pool: 17 repositories totaling 115,095 GitHub stars verified against exact GitHub API snapshots."
+      ]
+    },
+    {
+      "heading": "All 12 Surviving Clean-SPDX Open-Source Repositories",
+      "paragraphs": [
+        "Across the 12 surviving repositories, star distribution is strongly skewed toward general-purpose production infrastructure that churches share with educators, nonprofits, and independent broadcasters. OBS Studio alone accounts for 81,676 stars (75.8% of the surviving total), followed by Owncast with 11,780 stars (10.9%) and Plunk with 5,689 stars (5.3%). Together with Easy!Appointments (4,566 stars), those four horizontal tools deliver broadcast switching, self-hosted streaming, transactional email, and booking without charging per-campus SaaS fees.",
+        "The remaining eight repositories serve church-specific workflows directly. FreeShow (1,451 stars) handles sanctuary lyrics and presentation slides, ChurchCRM (1,030 stars) and EcclesiaCRM (65 stars) cover congregation management, CiviCRM (801 stars) supports larger nonprofit constituent and donor databases, ChordSheetJS (450 stars) parses chord charts for developers, ChurchApps contributes B1Admin (177 stars) and B1App (32 stars), and Local Church Management (62 stars) rounds out lightweight parish tracking.",
+        "Pay close attention to the exact last-pushed dates recorded in our audit. Eleven of the twelve surviving projects received commits within a five-day window between 2026-12-21 and 2026-12-25, showing active maintainer attention. The sole exception is eruditewbt/local_church_management (62 stars, MIT), last pushed on 2025-12-24—exactly twelve months earlier. It remains non-archived with a clean MIT license, yet any church evaluating it should verify open issues, security patches, and PHP/framework version support before importing real member data."
+      ],
+      "table": {
+        "headers": ["Repository", "Project Name", "SPDX License", "GitHub Stars", "Last Pushed", "Primary Church Role"],
+        "rows": [
+          ["obsproject/obs-studio", "OBS Studio", "GPL-2.0", "81,676", "2026-12-24", "Live encoding & sanctuary switching"],
+          ["owncast/owncast", "Owncast", "MIT", "11,780", "2026-12-23", "Self-hosted livestream & chat server"],
+          ["useplunk/plunk", "Plunk", "AGPL-3.0", "5,689", "2026-12-25", "Self-hosted email & announcements"],
+          ["alextselegidis/easyappointments", "Easy!Appointments", "GPL-3.0", "4,566", "2026-12-21", "Pastoral & room booking scheduler"],
+          ["ChurchApps/FreeShow", "FreeShow", "GPL-3.0", "1,451", "2026-12-23", "Worship lyric & slide projection"],
+          ["ChurchCRM/CRM", "ChurchCRM", "MIT", "1,030", "2026-12-25", "Self-hosted ChMS & families"],
+          ["civicrm/civicrm-core", "CiviCRM", "AGPL-3.0", "801", "2026-12-25", "Nonprofit CRM & constituent records"],
+          ["martijnversluis/ChordSheetJS", "ChordSheetJS", "GPL-2.0", "450", "2026-12-25", "Chord chart parsing library"],
+          ["ChurchApps/B1Admin", "B1Admin", "MIT", "177", "2026-12-25", "Church admin web console"],
+          ["phili67/ecclesiacrm", "EcclesiaCRM", "MIT", "65", "2026-12-24", "Church management fork (ChMS)"],
+          ["eruditewbt/local_church_management", "Local Church Management", "MIT", "62", "2025-12-24", "Lightweight congregation manager"],
+          ["ChurchApps/B1App", "B1App", "MIT", "32", "2026-12-25", "Member-facing church mobile/web app"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Breakdown: MIT, GPL, and AGPL Obligations",
+      "paragraphs": [
+        "Open source never means license-free. Each SPDX family carried by our 12 surviving repositories sets distinct rules if a church modifies the code, hosts a modified version for partner campuses, or embeds a library inside custom software. Note that software licenses govern source code only—they never grant permission to project or stream copyrighted worship lyrics or recorded music.",
+        "Six surviving repositories use the permissive MIT license (13,146 combined stars): Owncast, ChurchCRM, B1Admin, EcclesiaCRM, Local Church Management, and B1App. MIT permits churches, denominations, or third-party developers to customize, self-host, or build internal integrations with minimal disclosure obligations, provided copyright and license notices remain intact.",
+        "Four surviving projects use strong desktop/distribution copyleft licenses: GPL-2.0 covers OBS Studio (81,676 stars) and ChordSheetJS (450 stars) for 82,126 combined stars, while GPL-3.0 covers Easy!Appointments (4,566 stars) and FreeShow (1,451 stars) for 6,017 combined stars. For a local church running unmodified OBS Studio or FreeShow in its worship booth, GPL obligations rarely trigger friction. If a developer forks ChordSheetJS or FreeShow and distributes modified binaries outside the organization, GPL requires publishing the corresponding source code under the same license.",
+        "Two surviving repositories carry AGPL-3.0 (6,490 combined stars): Plunk (5,689 stars) and CiviCRM (801 stars). AGPL-3.0 closes the network-hosting gap present in older GPL versions. If a church or denominational IT team modifies Plunk or CiviCRM and lets external churches or members interact with that modified instance over the web, AGPL-3.0 requires offering the modified source code to those network users. Simply running unmodified upstream releases for your own congregation is straightforward, yet consult legal counsel before offering modified SaaS hosting to partner churches."
+      ],
+      "table": {
+        "headers": ["SPDX License", "Surviving Repos", "Total Stars", "Share of 107,779", "Included Projects"],
+        "rows": [
+          ["GPL-2.0", "2", "82,126", "76.2%", "OBS Studio (81,676), ChordSheetJS (450)"],
+          ["MIT", "6", "13,146", "12.2%", "Owncast, ChurchCRM, B1Admin, EcclesiaCRM, Local Church Management, B1App"],
+          ["AGPL-3.0", "2", "6,490", "6.0%", "Plunk (5,689), CiviCRM (801)"],
+          ["GPL-3.0", "2", "6,017", "5.6%", "Easy!Appointments (4,566), FreeShow (1,451)"]
+        ]
+      }
+    },
+    {
+      "heading": "Excluded and Media-Skipped Repositories Explained",
+      "paragraphs": [
+        "Five repositories from our wider 17-project audit pool do not appear in the live ChoirBellbird directory catalog. Splitting them clearly into two buckets prevents unfair confusion: one clean-SPDX active tool skipped strictly for missing catalog assets, and four tools excluded due to license classification or archival status.",
+        "First, quelea-projection/Quelea (GPL-3.0, 216 stars, pushed 2026-12-24, archived=false) passed every legal and maintenance criterion. It was skipped from the directory solely because matched local logo and preview assets were absent during catalog assembly. Churches evaluating free worship lyric projection alongside FreeShow (1,451 stars, GPL-3.0) can still review Quelea directly on its public repository, recognizing that its exclusion was strictly visual-asset bookkeeping rather than a quality or legal failure.",
+        "Second, four well-known repositories totaling 7,100 stars failed strict SPDX or active-maintenance filters. GitHub returned NOASSERTION for both pretix/pretix (2,602 stars, pushed 2026-12-23, non-archived) and bitfocus/companion (2,405 stars, pushed 2026-12-24, non-archived). NOASSERTION does not necessarily mean a project is closed-source; rather, automated license inspection detected custom, dual, or composite license terms that require manual legal review instead of a clean single-SPDX tag. Similarly, SparkDevNetwork/Rock (708 stars, pushed 2026-12-25, non-archived) returned NONE from GitHub's SPDX license API, meaning our audit could not confirm a standard machine-readable SPDX license header without manual review of its repository license file.",
+        "Finally, seven1m/onebody (1,385 stars, AGPL-3.0) carries a clean license tag yet is officially marked archived=true with its last push on 2021-01-29. Deploying an archived Rails application nearly six years past its final commit exposes church member records and contact logs to unpatched dependencies and missing maintainer support, which is why ChoirBellbird blocks archived repositories automatically regardless of star count."
+      ],
+      "table": {
+        "headers": ["Repository", "GitHub License", "Stars", "Archived", "Last Pushed", "Exclusion Bucket & Exact Reason"],
+        "rows": [
+          ["quelea-projection/Quelea", "GPL-3.0", "216", "false", "2026-12-24", "Media-skipped: clean SPDX, missing matched local logo/preview"],
+          ["pretix/pretix", "NOASSERTION", "2,602", "false", "2026-12-23", "License exclusion: non-standard / NOASSERTION SPDX status"],
+          ["bitfocus/companion", "NOASSERTION", "2,405", "false", "2026-12-24", "License exclusion: non-standard / NOASSERTION SPDX status"],
+          ["seven1m/onebody", "AGPL-3.0", "1,385", "true", "2021-01-29", "Archive exclusion: officially archived since 2021"],
+          ["SparkDevNetwork/Rock", "NONE", "708", "false", "2026-12-25", "License exclusion: GitHub API returned NONE"]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source vs. Verified 2026 Commercial USD Rate Cards",
+      "paragraphs": [
+        "Software licensing savings only matter when weighed honestly against real operational responsibilities. Comparing surviving clean-SPDX repositories against verified commercial USD rate cards from ChoirBellbird helps leadership committees see both the avoided annual invoice and the exact staff duties that shift in-house.",
+        "In sanctuary projection, FreeShow ($0 license, GPL-3.0) directly competes with Proclaim ($269.99/yr standard or $399.99/yr Pro). Churches with tech-literate media volunteers save the entire annual fee while gaining cross-platform desktop flexibility. In broadcast production, OBS Studio ($0, GPL-2.0) paired with Owncast ($0, MIT) removes software charges compared with BoxCast Essential ($109/mo annual, $119/mo monthly), StreamYard Core ($14/mo annual, $18/mo monthly), or Castr Starter ($199.99/yr), though Owncast requires managing your own server hosting, bandwidth scaling, SSL certificates, uptime monitoring, and video transcoding capacity.",
+        "In communications and scheduling, Plunk ($0, AGPL-3.0) replaces entry commercial email software like Brevo Starter ($9/mo, $97/yr annual) or Standard ($18/mo, $194/yr annual), though transactional email deliverability still requires external SMTP relay setup, DNS verification, and spam-reputation care. Easy!Appointments ($0, GPL-3.0) covers basic pastoral consultations and room reservations without committing to Skedda ($99–$349/mo per campus), while ChurchCRM, EcclesiaCRM, CiviCRM, and the ChurchApps duo (B1Admin and B1App) compete with commercial ChMS rate cards such as Breeze ($72/mo flat), ChurchTrac ($29–$119/mo by tier), ChMeetings ($0 free for 50 people up to $60/mo unlimited), and One Church Software ($58/mo monthly / $556.80/yr annual).",
+        "Remember: $0 licensing never equals $0 total cost of ownership. Every self-hosted web app demands backups, TLS renewals, security patches, disaster-recovery drills, and someone accountable when a Sunday login breaks. If only one volunteer understands Linux servers and that family relocates, paying $199.99/yr for Castr Starter or $269.99/yr for Proclaim can be dramatically safer than running unpaid infrastructure with zero backup steward."
+      ],
+      "table": {
+        "headers": ["Ministry Function", "Clean-SPDX OSS Option(s)", "Verified Commercial Benchmark (USD)", "Hidden Operational Duties to Budget"],
+        "rows": [
+          ["Worship projection", "FreeShow (GPL-3.0, 1,451 stars)", "Proclaim $269.99/yr (Pro $399.99/yr)", "Volunteer training, song import, separate copyright license"],
+          ["Live encoding / stream", "OBS Studio (GPL-2.0) + Owncast (MIT)", "BoxCast $109/mo annual; StreamYard $14/mo; Castr $199.99/yr", "Server hosting, egress bandwidth, encoding PC, failover"],
+          ["Email & notices", "Plunk (AGPL-3.0, 5,689 stars)", "Brevo $0 / $97/yr Starter; Text In Church $350/yr CORE", "DNS records, bounce handling, SMTP relay fees, opt-in compliance"],
+          ["Booking & calendar", "Easy!Appointments (GPL-3.0, 4,566 stars)", "Skedda $99–$349/mo per campus", "Web hosting, upgrades, calendar sync, conflict policy setup"],
+          ["Church database (ChMS)", "ChurchCRM, CiviCRM, B1Admin, B1App, EcclesiaCRM", "Breeze $72/mo; ChurchTrac $29–$119/mo; ChMeetings $0–$60/mo", "Encrypted backups, security patches, privacy access controls"]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Adoption Roadmap for Volunteer Tech Teams",
+      "paragraphs": [
+        "Most churches succeed with a hybrid stack rather than an ideological all-commercial or all-open-source rule. Adopt desktop open-source tools first, because OBS Studio and FreeShow run directly on the booth computer with minimal web-hosting risk and immediate fallback to local files if church internet drops during a storm.",
+        "Move self-hosted web apps (Owncast, Plunk, Easy!Appointments, ChurchCRM, B1Admin, or CiviCRM) into production only after writing down a two-person continuity plan. At minimum, document domain registration access, server backups stored off-site, restore testing cadence, and which vendor account holds outgoing email credentials. Treat that written handoff checklist as mandatory before retiring any paid ChMS or broadcast contract.",
+        "Finally, run a yearly dependency audit before December budgets close. Verify three fields on every deployed repository: last commit date, open security advisories, and exact license status. Watching Local Church Management sit at 2025-12-24—or remembering OneBody halted in January 2021—reminds leadership that maintenance velocity determines whether free software stays an asset or turns into technical debt."
+      ],
+      "bullets": [
+        "Stage 1 (Low risk, desktop only): Deploy OBS Studio for streaming capture and FreeShow for lyrics—no public server attack surface required.",
+        "Stage 2 (Moderate risk, utility web apps): Pilot Easy!Appointments for pastoral meetings or Owncast for church-owned streaming once two volunteers share server credentials.",
+        "Stage 3 (High stewardship, member records & mail): Host ChurchCRM, CiviCRM, EcclesiaCRM, B1Admin/B1App, or Plunk only with automated encrypted backups and documented incident recovery.",
+        "Re-check excluded projects manually if needed: inspect actual LICENSE files inside pretix, Bitfocus Companion, and Rock RMS with qualified counsel before approving commercial redistribution or multi-church hosting."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does this audit report 12 surviving repositories totaling 107,779 stars instead of including Quelea?",
+      "a": "Quelea (quelea-projection/Quelea, GPL-3.0, 216 stars, pushed 2026-12-24) passed both clean-SPDX license and active-status screening. It was skipped from the live ChoirBellbird directory catalog solely because matched local logo and preview assets were missing at build time, leaving 12 cataloged survivors totaling exactly 107,779 stars."
+    },
+    {
+      "q": "Are NOASSERTION and NONE license results proof that pretix, Bitfocus Companion, or Rock RMS are unsafe?",
+      "a": "No. Automated GitHub API inspection returns NOASSERTION when custom, dual, or composite license language falls outside a single standard SPDX identifier, and NONE when no standard machine-readable license file is detected. Churches wishing to deploy those projects simply need manual review of each repository's official LICENSE document rather than relying on automated badge checks."
+    },
+    {
+      "q": "Can a church legally modify Plunk or CiviCRM and host them for sister churches?",
+      "a": "Both Plunk (5,689 stars) and CiviCRM (801 stars) use AGPL-3.0. Under AGPL-3.0, if you modify the software and allow outside users to interact with it over a network, you must make the modified source code available to those users. Have legal counsel verify compliance obligations before operating a modified multi-church hosted instance."
+    },
+    {
+      "q": "Which surviving repository shows the oldest recent commit activity?",
+      "a": "eruditewbt/local_church_management (MIT, 62 stars, not archived) was last pushed on 2025-12-24—exactly twelve months earlier than the other eleven surviving repositories, which were all pushed between 2026-12-21 and 2026-12-25. Check maintainer activity and dependency compatibility carefully before choosing it for production records."
+    },
+    {
+      "q": "Does using FreeShow or OBS Studio replace CCLI or music streaming copyright permissions?",
+      "a": "No. Software licenses like GPL-2.0, GPL-3.0, MIT, and AGPL-3.0 apply strictly to the program code. Projecting lyrics, displaying chord charts, recording worship songs, or livestreaming music requires separate copyright permissions and compliance review outside the software itself."
+    },
+    {
+      "q": "When should a church pay for commercial SaaS instead of self-hosting open-source tools?",
+      "a": "Choose commercial options like Proclaim ($269.99/yr), Castr Starter ($199.99/yr), or Breeze ($72/mo) whenever fewer than two reliable volunteers can maintain servers, backups, security patches, and Sunday troubleshooting. Paying predictable SaaS fees often costs less than recovering from an unbacked server failure or stalled volunteer handoff."
+    }
+  ],
+  "sources": [
+    { "label": "OBS Studio Repository (GPL-2.0)", "url": "https://github.com/obsproject/obs-studio" },
+    { "label": "Owncast Repository (MIT)", "url": "https://github.com/owncast/owncast" },
+    { "label": "Plunk Repository (AGPL-3.0)", "url": "https://github.com/useplunk/plunk" },
+    { "label": "Easy!Appointments Repository (GPL-3.0)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "FreeShow Repository (GPL-3.0)", "url": "https://github.com/ChurchApps/FreeShow" },
+    { "label": "ChurchCRM Repository (MIT)", "url": "https://github.com/ChurchCRM/CRM" },
+    { "label": "CiviCRM Core Repository (AGPL-3.0)", "url": "https://github.com/civicrm/civicrm-core" },
+    { "label": "ChordSheetJS Repository (GPL-2.0)", "url": "https://github.com/martijnversluis/ChordSheetJS" },
+    { "label": "B1Admin Repository (MIT)", "url": "https://github.com/ChurchApps/B1Admin" },
+    { "label": "EcclesiaCRM Repository (MIT)", "url": "https://github.com/phili67/ecclesiacrm" },
+    { "label": "Local Church Management Repository (MIT)", "url": "https://github.com/eruditewbt/local_church_management" },
+    { "label": "B1App Repository (MIT)", "url": "https://github.com/ChurchApps/B1App" },
+    { "label": "Proclaim Pricing Benchmark", "url": "https://proclaim.logos.com/pricing" },
+    { "label": "BoxCast Pricing Benchmark", "url": "https://www.boxcast.com/pricing" },
+    { "label": "Skedda Pricing Benchmark", "url": "https://www.skedda.com/pricing" },
+    { "label": "Breeze ChMS Pricing Benchmark", "url": "https://www.breezechms.com/pricing" }
+  ]
+}
